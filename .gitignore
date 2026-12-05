@@ -1,0 +1,28 @@
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Generated data
+backend/data/neuroroute.db
+backend/data/*.joblib
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/

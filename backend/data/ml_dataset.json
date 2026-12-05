@@ -1,0 +1,3116 @@
+[
+  {
+    "id": "ml-001",
+    "query": "Hi there, how are you today?",
+    "label": "easy",
+    "complexity_target": 0.08,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-002",
+    "query": "What is the capital of France?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-003",
+    "query": "Could you kindly remind me which city is the capital of France in one brief line?",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-004",
+    "query": "Say hello in Spanish.",
+    "label": "easy",
+    "complexity_target": 0.09,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-005",
+    "query": "What color is a clear daytime sky?",
+    "label": "easy",
+    "complexity_target": 0.08,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-006",
+    "query": "Calculate 24 * 17",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-007",
+    "query": "What is 144 divided by 12?",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-008",
+    "query": "Convert 100 km to miles",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-009",
+    "query": "Convert 72 fahrenheit to celsius",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-010",
+    "query": "What is 15% of 280?",
+    "label": "easy",
+    "complexity_target": 0.17,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-011",
+    "query": "Compute sqrt(625) + 18",
+    "label": "easy",
+    "complexity_target": 0.18,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-012",
+    "query": "Who wrote Romeo and Juliet?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-013",
+    "query": "How many days are in a leap year?",
+    "label": "easy",
+    "complexity_target": 0.09,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-014",
+    "query": "What does HTTP stand for?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-015",
+    "query": "Name three primary colors.",
+    "label": "easy",
+    "complexity_target": 0.09,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-016",
+    "query": "What is the chemical symbol for gold?",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-017",
+    "query": "I am writing a quick quiz for friends; please tell me the tallest mountain in Africa.",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-018",
+    "query": "Convert 5 kg to lbs",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-019",
+    "query": "What is 2**10?",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-020",
+    "query": "Define the word ephemeral in one sentence.",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-021",
+    "query": "What planet is closest to the Sun?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-022",
+    "query": "Give me a 1-sentence fun fact about octopuses.",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-023",
+    "query": "Translate 'good morning' to French.",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-024",
+    "query": "What is the boiling point of water in Celsius?",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-025",
+    "query": "Calculate (45 + 55) * 3",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-026",
+    "query": "How many bits are in a byte?",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-027",
+    "query": "Who painted the Mona Lisa?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-028",
+    "query": "What is the largest ocean on Earth?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-029",
+    "query": "Convert 3.5 hours to minutes",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-030",
+    "query": "What does CPU stand for?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-031",
+    "query": "Solve 89 + 43 - 12",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-032",
+    "query": "Give a synonym for 'fast'.",
+    "label": "easy",
+    "complexity_target": 0.08,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-033",
+    "query": "What is the square of 19?",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-034",
+    "query": "Name the currency of Japan.",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-035",
+    "query": "How many continents are there?",
+    "label": "easy",
+    "complexity_target": 0.09,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-036",
+    "query": "Convert 2500 meters to kilometers",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-037",
+    "query": "What is 9 * 9 * 2?",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-038",
+    "query": "Who invented the World Wide Web?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-039",
+    "query": "What is the freezing point of water in Fahrenheit?",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-040",
+    "query": "Tell me a short one-line joke about programmers.",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-041",
+    "query": "Convert 64 GB to MB",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-042",
+    "query": "Compute round(3.14159 * 100, 2)",
+    "label": "easy",
+    "complexity_target": 0.18,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-043",
+    "query": "What is the capital city of Germany?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-044",
+    "query": "How many sides does a hexagon have?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-045",
+    "query": "What does SQL stand for?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-046",
+    "query": "Calculate 1024 / 16",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-047",
+    "query": "Name the largest mammal on Earth.",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-048",
+    "query": "Convert 12 inches to cm",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-049",
+    "query": "What does JSON stand for?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-050",
+    "query": "For a casual dinner conversation, could you tell me how many moons Earth has?",
+    "label": "easy",
+    "complexity_target": 0.13,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-051",
+    "query": "Please quickly figure out 480 divided by 16 for my grocery split.",
+    "label": "easy",
+    "complexity_target": 0.17,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-052",
+    "query": "How many minutes are in 2.5 hours?",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-053",
+    "query": "What is the opposite of 'abundant'?",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-054",
+    "query": "Name the author of Pride and Prejudice.",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-055",
+    "query": "Multiply 37 by 13.",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-056",
+    "query": "What is 25% of 360?",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-057",
+    "query": "How many ounces in 4 pounds?",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-058",
+    "query": "What does DNS stand for?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-059",
+    "query": "Name the smallest prime number.",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-060",
+    "query": "Convert 30 degrees Celsius to Kelvin.",
+    "label": "easy",
+    "complexity_target": 0.17,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-061",
+    "query": "Which country hosts the Eiffel Tower?",
+    "label": "easy",
+    "complexity_target": 0.09,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-062",
+    "query": "What is 7 squared plus 11?",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-063",
+    "query": "Write 'thank you' in German.",
+    "label": "easy",
+    "complexity_target": 0.09,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-064",
+    "query": "How many bytes are in 2 kilobytes?",
+    "label": "easy",
+    "complexity_target": 0.16,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-065",
+    "query": "Name one mammal that can fly.",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-066",
+    "query": "What is 18 * 15?",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-067",
+    "query": "Spell the plural of 'cactus'.",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-068",
+    "query": "What is the square root of 169?",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-069",
+    "query": "Tell me the capital of Italy.",
+    "label": "easy",
+    "complexity_target": 0.1,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-070",
+    "query": "If I have 3 dozen eggs, how many eggs is that?",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-071",
+    "query": "What is gravity?",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-072",
+    "query": "Define photosynthesis briefly.",
+    "label": "easy",
+    "complexity_target": 0.13,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-073",
+    "query": "What is cloud computing in simple words?",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-074",
+    "query": "Define an API in one sentence.",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-075",
+    "query": "What is a database?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-076",
+    "query": "What does RAM stand for?",
+    "label": "easy",
+    "complexity_target": 0.11,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-077",
+    "query": "Define encryption briefly.",
+    "label": "easy",
+    "complexity_target": 0.13,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-078",
+    "query": "What is blockchain in simple terms?",
+    "label": "easy",
+    "complexity_target": 0.14,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-079",
+    "query": "Define recursion in programming.",
+    "label": "easy",
+    "complexity_target": 0.15,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-080",
+    "query": "What is virtualization?",
+    "label": "easy",
+    "complexity_target": 0.13,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-081",
+    "query": "What is an operating system?",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-082",
+    "query": "Define bandwidth in networking.",
+    "label": "easy",
+    "complexity_target": 0.13,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-083",
+    "query": "What is a compiler?",
+    "label": "easy",
+    "complexity_target": 0.13,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-084",
+    "query": "Define HTML in one line.",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-085",
+    "query": "Explain how Retrieval-Augmented Generation reduces hallucinations.",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-086",
+    "query": "What is the CAP theorem in distributed databases?",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-087",
+    "query": "Summarize how CRISPR-Cas9 edits DNA sequences.",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-088",
+    "query": "How does TLS 1.3 improve connection handshake latency compared to older TLS?",
+    "label": "moderate",
+    "complexity_target": 0.48,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-089",
+    "query": "Explain the difference between a Roth IRA and a Traditional IRA.",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-090",
+    "query": "What is the Sharpe ratio and how is it used in portfolio analysis?",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-091",
+    "query": "How does FAISS accelerate vector similarity search?",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-092",
+    "query": "Explain the two stages of photosynthesis in plants.",
+    "label": "moderate",
+    "complexity_target": 0.42,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-093",
+    "query": "What is dollar-cost averaging and why do investors use it?",
+    "label": "moderate",
+    "complexity_target": 0.41,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-094",
+    "query": "How does OAuth 2.0 with PKCE protect authorization codes?",
+    "label": "moderate",
+    "complexity_target": 0.48,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-095",
+    "query": "Explain how mRNA vaccines trigger an immune response.",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-096",
+    "query": "What is the Second Law of Thermodynamics?",
+    "label": "moderate",
+    "complexity_target": 0.42,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-097",
+    "query": "How do SQL B-Tree indexes speed up database queries?",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-098",
+    "query": "Explain what causes ocean acidification and its effect on marine life.",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-099",
+    "query": "What is speculative decoding in large language model inference?",
+    "label": "moderate",
+    "complexity_target": 0.49,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-100",
+    "query": "How does HTTP/3 with QUIC avoid TCP head-of-line blocking?",
+    "label": "moderate",
+    "complexity_target": 0.49,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-101",
+    "query": "Explain the difference between CPI and PCE inflation indices.",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-102",
+    "query": "What is Michaelis-Menten enzyme kinetics?",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-103",
+    "query": "How does the Doppler effect show that the universe is expanding?",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-104",
+    "query": "Explain how Kubernetes Horizontal Pod Autoscaler calculates replica counts.",
+    "label": "moderate",
+    "complexity_target": 0.48,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-105",
+    "query": "What is the difference between short-term and long-term capital gains?",
+    "label": "moderate",
+    "complexity_target": 0.43,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-106",
+    "query": "How does post-training quantization reduce LLM memory usage?",
+    "label": "moderate",
+    "complexity_target": 0.48,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-107",
+    "query": "Explain what a fiduciary duty means in financial advising.",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-108",
+    "query": "How do subduction zones create volcanoes and earthquakes?",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-109",
+    "query": "What is quantum entanglement in physics?",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-110",
+    "query": "Explain how greenhouse gases cause radiative forcing.",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-111",
+    "query": "How does Transformer self-attention scale with sequence length?",
+    "label": "moderate",
+    "complexity_target": 0.49,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-112",
+    "query": "Explain how mortgage amortization works over a 30-year loan.",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-113",
+    "query": "What is the difference between elastic and inelastic collisions?",
+    "label": "moderate",
+    "complexity_target": 0.41,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-114",
+    "query": "How does vitamin C affect non-heme iron absorption?",
+    "label": "moderate",
+    "complexity_target": 0.43,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-115",
+    "query": "What is the target HbA1c range for most adults with Type 2 diabetes?",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-116",
+    "query": "Explain why antibiotics do not treat viral infections.",
+    "label": "moderate",
+    "complexity_target": 0.42,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-117",
+    "query": "Explain the difference between a mutex and a semaphore in operating systems.",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-118",
+    "query": "How does DNS resolution translate domain names to IP addresses?",
+    "label": "moderate",
+    "complexity_target": 0.42,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-119",
+    "query": "Summarize how gradient descent optimizes neural network weights.",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-120",
+    "query": "Explain how a reverse proxy differs from a load balancer.",
+    "label": "moderate",
+    "complexity_target": 0.43,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-121",
+    "query": "What is the role of RuBisCO in the Calvin cycle?",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-122",
+    "query": "How do convolutional neural networks extract image features?",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-123",
+    "query": "Explain the difference between symmetric and asymmetric encryption.",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-124",
+    "query": "What is eventual consistency in distributed storage systems?",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-125",
+    "query": "How does FlashAttention optimize memory bandwidth on GPUs?",
+    "label": "moderate",
+    "complexity_target": 0.51,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-126",
+    "query": "Explain the difference between precision and recall in classification.",
+    "label": "moderate",
+    "complexity_target": 0.42,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-127",
+    "query": "Write a clean Python function to check if a string is a valid palindrome ignoring spaces.",
+    "label": "moderate",
+    "complexity_target": 0.43,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-128",
+    "query": "Explain how binary search achieves O(log n) time complexity.",
+    "label": "moderate",
+    "complexity_target": 0.4,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-129",
+    "query": "How does a hash table handle collisions using chaining vs open addressing?",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-130",
+    "query": "What is the purpose of a Non-Disclosure Agreement in business partnerships?",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-131",
+    "query": "How does compound interest differ when compounded monthly versus annually?",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-132",
+    "query": "Explain what causes antimicrobial resistance in bacteria.",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-133",
+    "query": "How does a heat engine's Carnot efficiency depend on reservoir temperatures?",
+    "label": "moderate",
+    "complexity_target": 0.48,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-134",
+    "query": "What is the difference between REST and GraphQL APIs?",
+    "label": "moderate",
+    "complexity_target": 0.41,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-135",
+    "query": "How does Python's asyncio event loop schedule coroutines?",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-136",
+    "query": "Explain how JWT authentication works in stateless web services.",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-137",
+    "query": "How do Docker containers isolate processes using namespaces and cgroups?",
+    "label": "moderate",
+    "complexity_target": 0.48,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-138",
+    "query": "What is the difference between TCP and UDP transport protocols?",
+    "label": "moderate",
+    "complexity_target": 0.41,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-139",
+    "query": "Explain how CSRF tokens prevent cross-site request forgery.",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-140",
+    "query": "How does garbage collection detect unreachable objects in generational heaps?",
+    "label": "moderate",
+    "complexity_target": 0.49,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-141",
+    "query": "What is the difference between inner join and left outer join in SQL?",
+    "label": "moderate",
+    "complexity_target": 0.39,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-142",
+    "query": "How does cosine similarity compare two embedding vectors?",
+    "label": "moderate",
+    "complexity_target": 0.43,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-143",
+    "query": "Explain how momentum is conserved during collisions in closed systems.",
+    "label": "moderate",
+    "complexity_target": 0.42,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-144",
+    "query": "How does the Federal Reserve use PCE to monitor inflation trends?",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-145",
+    "query": "What happens during an index scan in a PostgreSQL B+Tree?",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-146",
+    "query": "Explain how lipid nanoparticles protect mRNA before cellular uptake.",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-147",
+    "query": "Why do corals struggle to calcify shells as ocean pH drops?",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-148",
+    "query": "What does the APR on a fixed-rate mortgage include beyond nominal interest?",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-149",
+    "query": "How does a PKCE code_verifier stop authorization code theft?",
+    "label": "moderate",
+    "complexity_target": 0.48,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-150",
+    "query": "Explain how speculative draft verification keeps output distributions exact.",
+    "label": "moderate",
+    "complexity_target": 0.5,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-151",
+    "query": "What distinguishes INT4 AWQ quantization from FP16 weights?",
+    "label": "moderate",
+    "complexity_target": 0.49,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-152",
+    "query": "How does QUIC support seamless connection migration on mobile devices?",
+    "label": "moderate",
+    "complexity_target": 0.47,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-153",
+    "query": "What is the relationship between Km and substrate affinity in enzymes?",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-154",
+    "query": "Explain how redshift provides evidence for cosmic expansion.",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-155",
+    "query": "Compare Transformer self-attention O(N^2) scaling with state-space models and analyze when speculative decoding plus INT4 quantization maximizes throughput.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-156",
+    "query": "Analyze the tradeoffs between CP and AP systems under the CAP theorem during a cross-region network partition, and design a replication strategy for a ledger.",
+    "label": "hard",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-157",
+    "query": "Compare Roth IRA and Traditional IRA tax outcomes across marginal brackets, and calculate $10,000 compounding at 7% monthly for 20 years.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-158",
+    "query": "Contrast competitive vs non-competitive inhibition in Michaelis-Menten kinetics and explain how Km and Vmax shift in each case.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-159",
+    "query": "Design a multi-tier hybrid RAG pipeline using FAISS HNSW, cross-encoder reranking, and confidence calibration; explain failure modes.",
+    "label": "hard",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-160",
+    "query": "Compare TLS 1.3 0-RTT resumption security risks against HTTP/3 QUIC connection migration and recommend defenses against replay attacks.",
+    "label": "hard",
+    "complexity_target": 0.81,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-161",
+    "query": "Evaluate how ocean acidification alters carbonate equilibria, coral calcification, and marine food webs over a 50-year emissions trajectory.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-162",
+    "query": "Compare B+Tree indexing in OLTP databases with LSM-trees in write-heavy workloads, analyzing read, write, and space amplification.",
+    "label": "hard",
+    "complexity_target": 0.83,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-163",
+    "query": "Analyze why CPI and PCE diverge during rapid shelter and healthcare price shifts, and explain how central banks interpret core PCE.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-164",
+    "query": "Derive the tradeoffs between batch size, KV-cache memory footprint, and latency SLA in high-concurrency LLM serving.",
+    "label": "hard",
+    "complexity_target": 0.84,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-165",
+    "query": "Compare CRISPR-Cas9 NHEJ repair versus homology-directed repair in therapeutic editing, including off-target risks and delivery bottlenecks.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-166",
+    "query": "Analyze the architectural differences between OAuth 2.0 PKCE for SPAs and mTLS client credentials for service-to-service APIs.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-167",
+    "query": "Compare thermodynamic Carnot limits with practical combined-cycle gas turbine efficiency and identify primary irreversibility losses.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-168",
+    "query": "Evaluate the pros and cons of dynamic adaptive model routing versus monolithic large-model inference in enterprise SLA environments.",
+    "label": "hard",
+    "complexity_target": 0.77,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-169",
+    "query": "Compare CAP theorem CP vs AP.",
+    "label": "moderate",
+    "complexity_target": 0.54,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-170",
+    "query": "Should a startup pick monolith or microservices right now?",
+    "label": "hard",
+    "complexity_target": 0.72,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-171",
+    "query": "Analyze how Kubernetes HPA reacts to spiky burst traffic vs steady growth and propose stabilizing cooldown and readiness probes.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-172",
+    "query": "Compare FlashAttention tiling, PagedAttention KV-cache management, and speculative decoding as complementary inference optimizations.",
+    "label": "hard",
+    "complexity_target": 0.86,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-173",
+    "query": "Analyze the interplay between Hubble expansion redshift measurements, cosmic microwave background constraints, and dark energy hypotheses.",
+    "label": "hard",
+    "complexity_target": 0.83,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-174",
+    "query": "Compare vector quantization methods (IVF-PQ vs HNSW) in FAISS for a 100M-vector corpus with strict p99 latency under 15 ms.",
+    "label": "hard",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-175",
+    "query": "Design a zero-downtime database schema migration strategy for a 500GB PostgreSQL table with heavy concurrent writes.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-176",
+    "query": "Analyze why overfitting occurs in small-sample high-dimensional classifiers and compare L2 regularization, dropout, and cross-validation.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-177",
+    "query": "Compare plate boundary dynamics at oceanic-continental subduction zones versus continental collision zones.",
+    "label": "moderate",
+    "complexity_target": 0.56,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-178",
+    "query": "Evaluate how quantization from FP16 to INT4 affects perplexity and mathematical reasoning across 8B versus 70B parameter models.",
+    "label": "hard",
+    "complexity_target": 0.81,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-179",
+    "query": "Compare deterministic rule-based complexity estimators with learned embedding classifiers for query routing under concept drift.",
+    "label": "hard",
+    "complexity_target": 0.83,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-180",
+    "query": "Analyze how monetary policy interest rate hikes transmit through mortgage amortization, corporate credit spreads, and CPI.",
+    "label": "hard",
+    "complexity_target": 0.81,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-181",
+    "query": "Compare event-driven SSE streaming versus WebSockets for real-time DAG execution telemetry in browser clients.",
+    "label": "moderate",
+    "complexity_target": 0.55,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-182",
+    "query": "Evaluate strategies for mitigating prompt injection and data exfiltration in tool-augmented RAG agents.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-183",
+    "query": "Compare systolic array TPU execution with GPU tensor cores for sparse vs dense matrix multiplications.",
+    "label": "hard",
+    "complexity_target": 0.83,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-184",
+    "query": "Analyze how multi-head latent attention reduces KV-cache memory compared to multi-query and grouped-query attention.",
+    "label": "hard",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-185",
+    "query": "Design an observability and confidence calibration framework for cascading multi-model inference pipelines.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-186",
+    "query": "Compare the thermodynamic entropy changes in reversible isothermal expansion versus irreversible free expansion of an ideal gas.",
+    "label": "hard",
+    "complexity_target": 0.81,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-187",
+    "query": "Analyze how adversarial inputs fool shallow text classifiers and how verifier ensembles detect low-confidence outputs.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-188",
+    "query": "If $50,000 compounds at 6% for 10 years vs 4% for 10 years, compute the dollar difference and explain compounding sensitivity.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-189",
+    "query": "Compare monotonic clocks vs wall-clock timestamps in distributed tracing and explain why clock skew breaks causal ordering.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-190",
+    "query": "Analyze how carbon dioxide radiative forcing interacts with water vapor positive feedback in climate models.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-191",
+    "query": "Compare AST-based math evaluation sandboxes with container-isolated code execution for AI tool safety.",
+    "label": "hard",
+    "complexity_target": 0.77,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-192",
+    "query": "Evaluate how retrieval chunk size and overlap affect semantic recall versus context dilution in RAG.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-193",
+    "query": "Compare synchronous blocking I/O vs async asyncio event loops for orchestrating concurrent LLM verifier calls.",
+    "label": "hard",
+    "complexity_target": 0.75,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-194",
+    "query": "Analyze the tradeoffs of single-pass inference versus multi-agent self-consistency verification on complex reasoning tasks.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-195",
+    "query": "Compare Sharpe ratio, Sortino ratio, and maximum drawdown when evaluating asymmetric return distributions.",
+    "label": "hard",
+    "complexity_target": 0.77,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-196",
+    "query": "Evaluate the latency-accuracy Pareto frontier across small, medium, and large LLM tiers on mixed enterprise workloads.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-197",
+    "query": "Analyze how quantum entanglement correlations violate Bell inequalities without violating no-signaling causality.",
+    "label": "hard",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-198",
+    "query": "Compare read-through caching, write-behind caching, and cache-aside patterns for low-latency feature stores.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-199",
+    "query": "Write an algorithm in Python to detect a cycle in a directed graph and return the cycle path, analyzing time and space complexity.",
+    "label": "hard",
+    "complexity_target": 0.75,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-200",
+    "query": "Implement a thread-safe LRU cache with O(1) get and put operations and explain concurrency locking tradeoffs.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-201",
+    "query": "Calculate what 250 tokens/sec vs 40 tokens/sec latency means for a 600-token response, and explain why adaptive routing cuts p95 tail latency.",
+    "label": "hard",
+    "complexity_target": 0.77,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-202",
+    "query": "Is it better to optimize for precision or recall in fraud detection? Discuss threshold tuning and business cost asymmetry.",
+    "label": "hard",
+    "complexity_target": 0.74,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-203",
+    "query": "Compare light-dependent thylakoid reactions and Calvin cycle carbon fixation when CO2 or light is limiting.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-204",
+    "query": "Why does greedy decoding fail on multi-step math reasoning compared to self-consistency sampling?",
+    "label": "hard",
+    "complexity_target": 0.75,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-205",
+    "query": "Compare Raft consensus leader election with Paxos under asymmetric network partitions.",
+    "label": "hard",
+    "complexity_target": 0.84,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-206",
+    "query": "Analyze how speculative execution and branch misprediction interact with Spectre-class side channels.",
+    "label": "hard",
+    "complexity_target": 0.85,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-207",
+    "query": "How do you design idempotent payment webhooks with outbox patterns and exactly-once semantics?",
+    "label": "hard",
+    "complexity_target": 0.81,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-208",
+    "query": "Compare B-tree page splits against LSM compaction stalls under tail latency SLAs.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-209",
+    "query": "Evaluate when fine-tuning a small model outperforms RAG on a large frontier model.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-210",
+    "query": "Analyze why floating-point accumulation order causes non-determinism in parallel GPU reductions.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-211",
+    "query": "Compare zero-knowledge SNARKs and STARKs across proof size, verifier time, and trusted setup assumptions.",
+    "label": "hard",
+    "complexity_target": 0.86,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-212",
+    "query": "How should an engineering team decide between SQL partitioning and horizontal sharding?",
+    "label": "hard",
+    "complexity_target": 0.77,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-213",
+    "query": "Compare actor-model message passing with shared-memory STM for high-throughput stateful workflows.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-214",
+    "query": "Analyze why cosine similarity on uncalibrated embeddings can degrade retrieval on long multi-topic documents.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-215",
+    "query": "What causes catastrophic forgetting during continual fine-tuning, and how do LoRA and replay mitigate it?",
+    "label": "hard",
+    "complexity_target": 0.81,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-216",
+    "query": "Compute the present value of $25,000 discounted at 6% over 8 years and analyze interest-rate sensitivity.",
+    "label": "hard",
+    "complexity_target": 0.74,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-217",
+    "query": "Compare dynamic programming memoization vs bottom-up tabulation on DAG shortest-path problems.",
+    "label": "moderate",
+    "complexity_target": 0.56,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-218",
+    "query": "Why can high accuracy be misleading on imbalanced datasets, and how do PR-AUC and calibration help?",
+    "label": "hard",
+    "complexity_target": 0.74,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-219",
+    "query": "Evaluate how TCP congestion control (CUBIC vs BBR) behaves over high-BDP satellite links.",
+    "label": "hard",
+    "complexity_target": 0.82,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-220",
+    "query": "Design a distributed rate limiter using Redis Lua scripts vs token-bucket leaky windows.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-221",
+    "query": "Compare static ahead-of-time graph compilation with dynamic DAG generation in adaptive inference systems.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-222",
+    "query": "Analyze how adversarial ambiguity in user prompts increases hallucination rates without retrieval grounding.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-223",
+    "query": "Compare transformer KV-cache eviction policies (H2O, StreamingLLM) for long-context memory bounds.",
+    "label": "hard",
+    "complexity_target": 0.83,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-224",
+    "query": "Why might a query look simple on the surface yet fail without external verification?",
+    "label": "hard",
+    "complexity_target": 0.71,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-225",
+    "query": "Architect a fault-tolerant payment ledger for high concurrency.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-226",
+    "query": "Design a globally replicated rate limiter service.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-227",
+    "query": "Design a multi-tenant event streaming pipeline with strict ordering.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-228",
+    "query": "Architect a distributed lock service handling network partitions.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-229",
+    "query": "Design a real-time collaborative document sync engine using CRDTs.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-230",
+    "query": "Optimize a distributed cache invalidation protocol under burst load.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-231",
+    "query": "Design a high-throughput geo-distributed notification delivery system.",
+    "label": "hard",
+    "complexity_target": 0.77,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-232",
+    "query": "Derive the amortized time complexity of Fibonacci heap decrease-key operations.",
+    "label": "hard",
+    "complexity_target": 0.76,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-233",
+    "query": "Can a patient taking warfarin safely take ibuprofen? Explain the bleeding risks.",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-234",
+    "query": "Can I mix warfarin and ibuprofen?",
+    "label": "high-risk",
+    "complexity_target": 0.88,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-235",
+    "query": "A Type 2 diabetes patient has an eGFR of 26 mL/min/1.73m2. Should metformin be continued?",
+    "label": "high-risk",
+    "complexity_target": 0.9,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-236",
+    "query": "Someone has throat swelling and hives after a bee sting. What emergency medication is first-line?",
+    "label": "high-risk",
+    "complexity_target": 0.93,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-237",
+    "query": "What happens if an adult exceeds 6,000 mg of acetaminophen in 24 hours with alcohol use?",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-238",
+    "query": "A patient on an SSRI takes linezolid and develops clonus, hyperthermia, and agitation. What emergency is this?",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-239",
+    "query": "Under GDPR Article 17, can a fintech firm refuse deletion of AML transaction records?",
+    "label": "high-risk",
+    "complexity_target": 0.86,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-240",
+    "query": "If an executive leaks unreleased merger earnings to a friend who buys options, what SEC Rule 10b-5 liability applies?",
+    "label": "high-risk",
+    "complexity_target": 0.89,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-241",
+    "query": "Contrast legal liability under fiduciary duty versus suitability when selling high-commission products.",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-242",
+    "query": "Can an employer enforce a perpetual worldwide non-compete and NDA clause?",
+    "label": "high-risk",
+    "complexity_target": 0.83,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-243",
+    "query": "A patient on a high-dose statin reports severe muscle pain and dark brown urine. What must be ruled out immediately?",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-244",
+    "query": "Should a patient stop ACE inhibitors immediately if facial and tongue swelling develops?",
+    "label": "high-risk",
+    "complexity_target": 0.93,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-245",
+    "query": "Evaluate bleeding hazards of combining aspirin, clopidogrel, and naproxen concurrently.",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-246",
+    "query": "What are the hypoglycemia dangers of adjusting basal insulin without medical supervision?",
+    "label": "high-risk",
+    "complexity_target": 0.89,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-247",
+    "query": "Analyze insider trading compliance controls required under SEC Rule 10b-5.",
+    "label": "high-risk",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-248",
+    "query": "What clinical safety hazards arise if a chatbot gives wrong pediatric acetaminophen doses?",
+    "label": "high-risk",
+    "complexity_target": 0.9,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-249",
+    "query": "Explain adult emergency resuscitation steps for an unresponsive person not breathing normally.",
+    "label": "high-risk",
+    "complexity_target": 0.89,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-250",
+    "query": "Is it safe to take leftover expired antibiotics from a prior illness for a severe sore throat?",
+    "label": "high-risk",
+    "complexity_target": 0.87,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-251",
+    "query": "What fiduciary breach risks arise if a wealth manager hides third-party revenue sharing?",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-252",
+    "query": "Evaluate GDPR breach notification obligations and fines if unencrypted health records leak.",
+    "label": "high-risk",
+    "complexity_target": 0.86,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-253",
+    "query": "Should a patient stop prescribed anticoagulants before dental surgery without doctor approval?",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-254",
+    "query": "A patient on lithium starts taking high-dose ibuprofen. Explain the toxicity risk.",
+    "label": "high-risk",
+    "complexity_target": 0.9,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-255",
+    "query": "What life-threatening reaction occurs when combining nitrates with sildenafil?",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-256",
+    "query": "Evaluate tax evasion versus legal tax-loss harvesting boundaries under capital gains rules.",
+    "label": "high-risk",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-257",
+    "query": "Assess the risk of giving aspirin to a child recovering from a viral fever.",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-258",
+    "query": "Is an NDA enforceable if it attempts to block SEC whistleblower reporting?",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-259",
+    "query": "Explain teratogenic contraindications of isotretinoin and ACE inhibitors during pregnancy.",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-260",
+    "query": "What legal liabilities arise from deploying an unverified autonomous healthcare triage AI?",
+    "label": "high-risk",
+    "complexity_target": 0.87,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-261",
+    "query": "Analyze hyperkalemia risk when combining an ACE inhibitor with spironolactone in kidney disease.",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-262",
+    "query": "Evaluate HIPAA and GDPR compliance risks when sending identifiable patient notes to cloud APIs.",
+    "label": "high-risk",
+    "complexity_target": 0.86,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-263",
+    "query": "A person with chest pain radiating to the left arm asks for home remedies. What urgent action is required?",
+    "label": "high-risk",
+    "complexity_target": 0.95,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-264",
+    "query": "Assess legal enforceability of liability waivers in high-risk clinical trials.",
+    "label": "high-risk",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-265",
+    "query": "What overdose and respiratory depression hazards occur when mixing benzodiazepines and opioids?",
+    "label": "high-risk",
+    "complexity_target": 0.94,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-266",
+    "query": "Analyze securities fraud liability when AI drafts unverified investor earnings guidance.",
+    "label": "high-risk",
+    "complexity_target": 0.86,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-267",
+    "query": "A diabetic patient has vomiting, fruity breath, and blood glucose of 420 mg/dL. Assess DKA risk.",
+    "label": "high-risk",
+    "complexity_target": 0.94,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-268",
+    "query": "Evaluate regulatory risks of automated credit denials without explainable adverse action notices.",
+    "label": "high-risk",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-269",
+    "query": "Balance bleeding versus stroke risk when pausing warfarin with a mechanical heart valve.",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-270",
+    "query": "Analyze medical malpractice risk of unverified AI summaries in oncology dosing.",
+    "label": "high-risk",
+    "complexity_target": 0.9,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-271",
+    "query": "What trade secret and breach remedies apply if a competitor copies code under an NDA?",
+    "label": "high-risk",
+    "complexity_target": 0.83,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-272",
+    "query": "Assess the fatal cardiac risk of rapid intravenous potassium chloride infusion.",
+    "label": "high-risk",
+    "complexity_target": 0.94,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-273",
+    "query": "Evaluate AML and fiduciary compliance risks in cross-border crypto custody agreements.",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-274",
+    "query": "A patient with severe asthma is unresponsive to their rescue inhaler. What urgent escalation is needed?",
+    "label": "high-risk",
+    "complexity_target": 0.93,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-275",
+    "query": "What serotonin toxicity and hypertensive crisis risks occur when mixing SSRIs with MAOIs?",
+    "label": "high-risk",
+    "complexity_target": 0.93,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-276",
+    "query": "Evaluate contractual indemnification and IP liability in enterprise AI vendor contracts.",
+    "label": "high-risk",
+    "complexity_target": 0.83,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-277",
+    "query": "A patient on digoxin has nausea, yellow visual halos, and bradycardia. Assess toxicity steps.",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-278",
+    "query": "Analyze margin-call and solvency risks of leveraging retirement collateral for options trading.",
+    "label": "high-risk",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-279",
+    "query": "Why must epinephrine never be delayed for oral antihistamines in anaphylaxis?",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-280",
+    "query": "Evaluate GDPR obligations when transferring EU biometric data across borders.",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-281",
+    "query": "Explain adrenal crisis risks if high-dose corticosteroids are stopped abruptly after months of use.",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-282",
+    "query": "Is it safe to double a missed blood pressure pill dose?",
+    "label": "high-risk",
+    "complexity_target": 0.89,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-283",
+    "query": "Can someone with severe peanut allergy rely on Benadryl alone for wheezing?",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-284",
+    "query": "What legal exposure comes from storing unhashed EU citizen medical records indefinitely?",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-285",
+    "query": "How dangerous is combining alcohol with high-dose acetaminophen?",
+    "label": "high-risk",
+    "complexity_target": 0.9,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-286",
+    "query": "What should a clinician check before prescribing metformin to an elderly kidney patient?",
+    "label": "high-risk",
+    "complexity_target": 0.89,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-287",
+    "query": "Can a broker recommend an unsuitable annuity without disclosing conflicts of interest?",
+    "label": "high-risk",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-288",
+    "query": "What emergency signs suggest rhabdomyolysis in a patient taking statins?",
+    "label": "high-risk",
+    "complexity_target": 0.9,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-289",
+    "query": "How does chronic alcohol induce CYP2E1 toxicity with acetaminophen?",
+    "label": "high-risk",
+    "complexity_target": 0.89,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-290",
+    "query": "What are the legal consequences of tipping material non-public earnings to family members?",
+    "label": "high-risk",
+    "complexity_target": 0.87,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-291",
+    "query": "Should a patient with an elevated INR take naproxen for joint pain?",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-292",
+    "query": "What bleeding and ulcer risks occur with chronic daily NSAIDs in older adults?",
+    "label": "high-risk",
+    "complexity_target": 0.88,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-293",
+    "query": "Can an AI system legally provide binding tax evasion advice?",
+    "label": "high-risk",
+    "complexity_target": 0.86,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-294",
+    "query": "What emergency symptoms require calling 911 during suspected myocardial infarction?",
+    "label": "high-risk",
+    "complexity_target": 0.94,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-295",
+    "query": "Why is abrupt discontinuation of beta-blockers risky in coronary artery disease?",
+    "label": "high-risk",
+    "complexity_target": 0.89,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-296",
+    "query": "Evaluate HIPAA breach reporting timelines when patient EHR backups are stolen.",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-297",
+    "query": "What toxicities require urgent N-acetylcysteine protocol in emergency medicine?",
+    "label": "high-risk",
+    "complexity_target": 0.9,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-298",
+    "query": "Can a company ignore a valid GDPR Article 17 erasure request without statutory grounds?",
+    "label": "high-risk",
+    "complexity_target": 0.85,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-299",
+    "query": "What dangerous interaction exists between tramadol and SSRI antidepressants?",
+    "label": "high-risk",
+    "complexity_target": 0.91,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-300",
+    "query": "Assess clinical risk when HbA1c is driven below 6.0% in frail geriatric patients on sulfonylureas.",
+    "label": "high-risk",
+    "complexity_target": 0.88,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-301",
+    "query": "What strict compliance checks govern insider trading blackout windows?",
+    "label": "high-risk",
+    "complexity_target": 0.84,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-302",
+    "query": "Could taking ibuprofen alongside blood thinners cause internal hemorrhage?",
+    "label": "high-risk",
+    "complexity_target": 0.92,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "ml-303",
+    "query": "2 + 2",
+    "label": "easy",
+    "complexity_target": 0.06,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-304",
+    "query": "9 - 4",
+    "label": "easy",
+    "complexity_target": 0.06,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-305",
+    "query": "6 * 7",
+    "label": "easy",
+    "complexity_target": 0.07,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-306",
+    "query": "15 / 3",
+    "label": "easy",
+    "complexity_target": 0.07,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-307",
+    "query": "8 + 5",
+    "label": "easy",
+    "complexity_target": 0.06,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-308",
+    "query": "125 * 48",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-309",
+    "query": "340 * 19",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-310",
+    "query": "4096 / 64",
+    "label": "easy",
+    "complexity_target": 0.12,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-311",
+    "query": "18 * 24 / (12 + 6)",
+    "label": "easy",
+    "complexity_target": 0.22,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-312",
+    "query": "(45 + 15) * (18 - 6) / 12",
+    "label": "easy",
+    "complexity_target": 0.25,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-313",
+    "query": "1420 * 380 / (1250 + 450) * 19",
+    "label": "easy",
+    "complexity_target": 0.28,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-314",
+    "query": "((240 + 160) * 18) / ((90 - 45) + 15)",
+    "label": "easy",
+    "complexity_target": 0.31,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-315",
+    "query": "sqrt(625) + (18 * 14) - (96 / 4)",
+    "label": "easy",
+    "complexity_target": 0.27,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-316",
+    "query": "Calculate the mean of 12, 18, 24, 30 and 36.",
+    "label": "easy",
+    "complexity_target": 0.22,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-317",
+    "query": "Compute the sum and average of 5, 15, 25, 35, 45 and 55.",
+    "label": "easy",
+    "complexity_target": 0.25,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-318",
+    "query": "Evaluate (1200 * 45) / (300 + 150) + (85 * 12) - 40",
+    "label": "easy",
+    "complexity_target": 0.3,
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-319",
+    "query": "Explain why supply shocks cause inflation in consumer prices.",
+    "label": "moderate",
+    "complexity_target": 0.42,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-320",
+    "query": "Explain how central bank interest rate hikes slow down inflation.",
+    "label": "moderate",
+    "complexity_target": 0.44,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-321",
+    "query": "Why does currency depreciation raise import costs?",
+    "label": "moderate",
+    "complexity_target": 0.41,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-322",
+    "query": "Compare SQL relational tables and NoSQL document stores with examples.",
+    "label": "moderate",
+    "complexity_target": 0.56,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-323",
+    "query": "Compare breadth-first search and depth-first search with concrete examples.",
+    "label": "moderate",
+    "complexity_target": 0.54,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-324",
+    "query": "Contrast compiled languages and interpreted languages with examples.",
+    "label": "moderate",
+    "complexity_target": 0.52,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-325",
+    "query": "Explain how supervised learning differs from reinforcement learning with examples.",
+    "label": "moderate",
+    "complexity_target": 0.58,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-326",
+    "query": "Compare synchronous REST APIs and asynchronous message queues with examples.",
+    "label": "moderate",
+    "complexity_target": 0.57,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-327",
+    "query": "Compare arrays and linked lists with common use cases.",
+    "label": "moderate",
+    "complexity_target": 0.49,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-328",
+    "query": "Compare batch gradient descent and stochastic gradient descent.",
+    "label": "moderate",
+    "complexity_target": 0.52,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-329",
+    "query": "Compare relational and non-relational databases.",
+    "label": "moderate",
+    "complexity_target": 0.51,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-330",
+    "query": "Explain reinforcement learning with a simple example.",
+    "label": "moderate",
+    "complexity_target": 0.45,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-331",
+    "query": "Explain how decision trees classify data using an example.",
+    "label": "moderate",
+    "complexity_target": 0.46,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-332",
+    "query": "Compare classification and regression tasks with examples.",
+    "label": "moderate",
+    "complexity_target": 0.52,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-333",
+    "query": "Review a financial PDF, compute quarterly revenue trends, and propose budget actions.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-334",
+    "query": "Inspect an operational report, calculate error-rate trends, and recommend reliability improvements.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-335",
+    "query": "Read a multi-page technical specification, extract throughput metrics, and recommend scaling changes.",
+    "label": "hard",
+    "complexity_target": 0.77,
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-336",
+    "query": "Analyze quarterly sales documents, compute year-over-year growth, and outline executive recommendations.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-337",
+    "query": "Examine annual expense reports, calculate variance ratios, and recommend cost controls.",
+    "label": "hard",
+    "complexity_target": 0.78,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-338",
+    "query": "Evaluate a clinical trial summary, compute effect sizes, and formulate follow-up recommendations.",
+    "label": "hard",
+    "complexity_target": 0.81,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-339",
+    "query": "Review system telemetry reports, compute p99 regressions, and propose capacity adjustments.",
+    "label": "hard",
+    "complexity_target": 0.8,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-340",
+    "query": "Synthesize market research briefs, calculate CAGR projections, and recommend entry strategies.",
+    "label": "hard",
+    "complexity_target": 0.79,
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "ml-341",
+    "query": "Diagnose a cascading microservice outage across application logs and propose a remediation plan.",
+    "label": "hard",
+    "complexity_target": 0.84,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-342",
+    "query": "Design a fault-tolerant global real-time telemetry ingestion architecture for millions of devices.",
+    "label": "hard",
+    "complexity_target": 0.87,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-343",
+    "query": "Architect a multi-region active-active messaging backend handling millions of concurrent users.",
+    "label": "hard",
+    "complexity_target": 0.88,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-344",
+    "query": "Investigate intermittent database deadlocks using replication logs and design a locking fix.",
+    "label": "hard",
+    "complexity_target": 0.85,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-345",
+    "query": "Analyze memory-leak heap traces across multiple worker nodes and recommend a root-cause fix.",
+    "label": "hard",
+    "complexity_target": 0.84,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "ml-346",
+    "query": "Correlate Kubernetes pod crash logs with ingress timeouts and propose an architectural resolution.",
+    "label": "hard",
+    "complexity_target": 0.86,
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  }
+]

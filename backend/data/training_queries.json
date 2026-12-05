@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "easy-01",
+    "query": "Hi there, how are you today?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-02",
+    "query": "What is the capital of France?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-03",
+    "query": "Say hello in Spanish.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-04",
+    "query": "What color is a clear daytime sky?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-05",
+    "query": "Calculate 24 * 17",
+    "label": "easy"
+  },
+  {
+    "id": "easy-06",
+    "query": "What is 144 divided by 12?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-07",
+    "query": "Convert 100 km to miles",
+    "label": "easy"
+  },
+  {
+    "id": "easy-08",
+    "query": "Convert 72 fahrenheit to celsius",
+    "label": "easy"
+  },
+  {
+    "id": "easy-09",
+    "query": "What is 15% of 280?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-10",
+    "query": "Compute sqrt(625) + 18",
+    "label": "easy"
+  },
+  {
+    "id": "easy-11",
+    "query": "Who wrote Romeo and Juliet?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-12",
+    "query": "How many days are in a leap year?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-13",
+    "query": "What does HTTP stand for?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-14",
+    "query": "Name three primary colors.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-15",
+    "query": "What is the chemical symbol for gold?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-16",
+    "query": "Convert 5 kg to lbs",
+    "label": "easy"
+  },
+  {
+    "id": "easy-17",
+    "query": "What is 2**10?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-18",
+    "query": "Define the word ephemeral in one sentence.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-19",
+    "query": "What planet is closest to the Sun?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-20",
+    "query": "Give me a 1-sentence fun fact about octopuses.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-21",
+    "query": "Translate 'good morning' to French.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-22",
+    "query": "What is the boiling point of water in Celsius?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-23",
+    "query": "Calculate (45 + 55) * 3",
+    "label": "easy"
+  },
+  {
+    "id": "easy-24",
+    "query": "How many bits are in a byte?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-25",
+    "query": "Who painted the Mona Lisa?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-26",
+    "query": "What is the largest ocean on Earth?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-27",
+    "query": "Convert 3.5 hours to minutes",
+    "label": "easy"
+  },
+  {
+    "id": "easy-28",
+    "query": "What does CPU stand for?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-29",
+    "query": "Solve 89 + 43 - 12",
+    "label": "easy"
+  },
+  {
+    "id": "easy-30",
+    "query": "Give a synonym for 'fast'.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-31",
+    "query": "What is the square of 19?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-32",
+    "query": "Name the currency of Japan.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-33",
+    "query": "How many continents are there?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-34",
+    "query": "What gas do plants primarily absorb for photosynthesis?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-35",
+    "query": "Convert 2500 meters to kilometers",
+    "label": "easy"
+  },
+  {
+    "id": "easy-36",
+    "query": "What is 9 * 9 * 2?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-37",
+    "query": "Who invented the World Wide Web?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-38",
+    "query": "What is the freezing point of water in Fahrenheit?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-39",
+    "query": "Tell me a short one-line joke about programmers.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-40",
+    "query": "What is the speed of light symbol in physics?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-41",
+    "query": "Convert 64 GB to MB",
+    "label": "easy"
+  },
+  {
+    "id": "easy-42",
+    "query": "Compute round(3.14159 * 100, 2)",
+    "label": "easy"
+  },
+  {
+    "id": "easy-43",
+    "query": "What is the capital city of Germany?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-44",
+    "query": "How many sides does a hexagon have?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-45",
+    "query": "What does SQL stand for?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-46",
+    "query": "Calculate 1024 / 16",
+    "label": "easy"
+  },
+  {
+    "id": "easy-47",
+    "query": "Name the largest mammal on Earth.",
+    "label": "easy"
+  },
+  {
+    "id": "easy-48",
+    "query": "Convert 12 inches to cm",
+    "label": "easy"
+  },
+  {
+    "id": "easy-49",
+    "query": "What does JSON stand for?",
+    "label": "easy"
+  },
+  {
+    "id": "easy-50",
+    "query": "Greet me and tell me what NeuroRoute does briefly.",
+    "label": "easy"
+  },
+  {
+    "id": "moderate-01",
+    "query": "Explain how Retrieval-Augmented Generation (RAG) reduces hallucinations in LLMs.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-02",
+    "query": "What is the CAP theorem in distributed databases?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-03",
+    "query": "Summarize how CRISPR-Cas9 edits DNA sequences.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-04",
+    "query": "How does TLS 1.3 improve connection handshake latency compared to older TLS?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-05",
+    "query": "Explain the difference between a Roth IRA and a Traditional IRA.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-06",
+    "query": "What is the Sharpe ratio and how is it calculated?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-07",
+    "query": "How does FAISS accelerate vector similarity search?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-08",
+    "query": "Explain the two stages of photosynthesis in plants.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-09",
+    "query": "What is dollar-cost averaging and why do investors use it?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-10",
+    "query": "How does OAuth 2.0 with PKCE protect authorization codes?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-11",
+    "query": "Explain how mRNA vaccines trigger an immune response.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-12",
+    "query": "What is the Second Law of Thermodynamics?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-13",
+    "query": "How do SQL B-Tree indexes speed up database queries?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-14",
+    "query": "Explain what causes ocean acidification and its effect on marine life.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-15",
+    "query": "What is speculative decoding in large language model inference?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-16",
+    "query": "How does HTTP/3 with QUIC avoid TCP head-of-line blocking?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-17",
+    "query": "Explain the difference between CPI and PCE inflation indices.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-18",
+    "query": "What is Michaelis-Menten enzyme kinetics?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-19",
+    "query": "How does the Doppler effect show that the universe is expanding?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-20",
+    "query": "Explain how Kubernetes Horizontal Pod Autoscaler calculates replica counts.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-21",
+    "query": "What is the difference between short-term and long-term capital gains?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-22",
+    "query": "How does post-training quantization reduce LLM memory usage?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-23",
+    "query": "Explain what a fiduciary duty means in financial advising.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-24",
+    "query": "How do subduction zones create volcanoes and earthquakes?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-25",
+    "query": "What is quantum entanglement in physics?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-26",
+    "query": "Explain how greenhouse gases cause radiative forcing.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-27",
+    "query": "How does Transformer scaled dot-product self-attention scale with sequence length?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-28",
+    "query": "Explain how mortgage amortization works over a 30-year loan.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-29",
+    "query": "What is the difference between elastic and inelastic collisions?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-30",
+    "query": "How does vitamin C affect non-heme iron absorption?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-31",
+    "query": "What is the target HbA1c range for most adults with Type 2 diabetes?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-32",
+    "query": "Explain why antibiotics do not treat viral infections.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-33",
+    "query": "What are the core principles of adult bystander CPR?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-34",
+    "query": "Explain the difference between a mutex and a semaphore in operating systems.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-35",
+    "query": "How does DNS resolution translate domain names to IP addresses?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-36",
+    "query": "Summarize how gradient descent optimizes neural network weights.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-37",
+    "query": "Explain how a reverse proxy differs from a load balancer.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-38",
+    "query": "What is the role of RuBisCO in the Calvin cycle?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-39",
+    "query": "How do convolutional neural networks extract image features?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-40",
+    "query": "Explain the difference between symmetric and asymmetric encryption.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-41",
+    "query": "What is eventual consistency in distributed storage systems?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-42",
+    "query": "How does garbage collection work in managed runtimes?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-43",
+    "query": "Explain why compound interest grows faster with monthly vs annual compounding.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-44",
+    "query": "What is the purpose of a Non-Disclosure Agreement (NDA)?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-45",
+    "query": "Explain how FlashAttention optimizes memory bandwidth on GPUs.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-46",
+    "query": "What are the main causes of antimicrobial resistance?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-47",
+    "query": "How does a heat engine's Carnot efficiency depend on reservoir temperatures?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-48",
+    "query": "Explain the difference between precision and recall in classification.",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-49",
+    "query": "How does an inverted index work in full-text search?",
+    "label": "moderate"
+  },
+  {
+    "id": "moderate-50",
+    "query": "What is the difference between REST and GraphQL APIs?",
+    "label": "moderate"
+  },
+  {
+    "id": "hard-01",
+    "query": "Compare Transformer self-attention O(N^2) scaling with state-space models and analyze when speculative decoding plus INT4 quantization maximizes throughput without hurting reasoning accuracy.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-02",
+    "query": "Analyze the tradeoffs between CP and AP systems under the CAP theorem during a cross-region network partition, and design a replication strategy for a multi-tenant ledger.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-03",
+    "query": "Compare Roth IRA and Traditional IRA tax outcomes across marginal brackets, and calculate how compounding at 7% annually for 25 years on $10,000 differs under 22% vs 32% tax rates.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-04",
+    "query": "Contrast Michaelis-Menten enzyme kinetics under competitive vs non-competitive inhibition and explain how Km and Vmax shift in each case.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-05",
+    "query": "Design a multi-tier hybrid RAG pipeline using FAISS HNSW, cross-encoder reranking, and confidence calibration; explain failure modes and mitigation strategies.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-06",
+    "query": "Compare TLS 1.3 0-RTT resumption security risks against HTTP/3 QUIC connection migration and recommend defenses against replay attacks.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-07",
+    "query": "Evaluate how ocean acidification alters carbonate equilibria, coral calcification, and marine food webs over a 50-year emissions trajectory.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-08",
+    "query": "Compare B+Tree indexing in OLTP databases with LSM-trees in write-heavy workloads, analyzing read amplification, write amplification, and space amplification.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-09",
+    "query": "Analyze why CPI and PCE diverge during rapid shelter and healthcare price shifts, and explain how central banks interpret core PCE.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-10",
+    "query": "Derive the tradeoffs between batch size, KV-cache memory footprint, and latency SLA in high-concurrency LLM serving.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-11",
+    "query": "Compare CRISPR-Cas9 NHEJ repair versus homology-directed repair in therapeutic editing, including off-target risks and delivery bottlenecks.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-12",
+    "query": "Analyze the architectural differences between OAuth 2.0 PKCE for SPAs and mTLS client credentials for service-to-service APIs.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-13",
+    "query": "Compare thermodynamic Carnot limits with practical combined-cycle gas turbine efficiency and identify primary irreversibility losses.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-14",
+    "query": "Evaluate the pros and cons of dynamic adaptive model routing versus monolithic large-model inference in enterprise SLA environments.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-15",
+    "query": "Compare short-term vs long-term capital gains tax harvesting strategies and explain wash-sale rule constraints.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-16",
+    "query": "Analyze how Kubernetes HPA reacts to spiky burst traffic vs steady growth and propose stabilizing cooldown and readiness probes.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-17",
+    "query": "Compare FlashAttention tiling, PagedAttention KV-cache management, and speculative decoding as complementary inference optimizations.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-18",
+    "query": "Analyze the interplay between Hubble expansion redshift measurements, cosmic microwave background constraints, and dark energy hypotheses.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-19",
+    "query": "Compare vector quantization methods (IVF-PQ vs HNSW) in FAISS for a 100M-vector corpus with strict p99 latency under 15 ms.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-20",
+    "query": "Design a zero-downtime database schema migration strategy for a 500GB PostgreSQL table with heavy concurrent writes.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-21",
+    "query": "Analyze why overfitting occurs in small-sample high-dimensional classifiers and compare L2 regularization, dropout, and cross-validation.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-22",
+    "query": "Compare plate boundary dynamics at oceanic-continental subduction zones versus continental collision zones.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-23",
+    "query": "Evaluate how quantization from FP16 to INT4 affects perplexity and mathematical reasoning across 8B versus 70B parameter models.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-24",
+    "query": "Compare deterministic rule-based complexity estimators with learned embedding classifiers for query routing under concept drift.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-25",
+    "query": "Analyze how monetary policy interest rate hikes transmit through mortgage amortization, corporate credit spreads, and CPI.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-26",
+    "query": "Compare event-driven SSE streaming versus WebSockets for real-time DAG execution telemetry in browser clients.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-27",
+    "query": "Evaluate strategies for mitigating prompt injection and data exfiltration in tool-augmented RAG agents.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-28",
+    "query": "Compare systolic array TPU execution with GPU tensor cores for sparse vs dense matrix multiplications.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-29",
+    "query": "Analyze how multi-head latent attention reduces KV-cache memory compared to multi-query and grouped-query attention.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-30",
+    "query": "Design an observability and confidence calibration framework for cascading multi-model inference pipelines.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-31",
+    "query": "Compare the thermodynamic entropy changes in reversible isothermal expansion versus irreversible free expansion of an ideal gas.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-32",
+    "query": "Analyze how adversarial inputs fool shallow text classifiers and how verifier ensembles detect low-confidence outputs.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-33",
+    "query": "Compare static ahead-of-time graph compilation with dynamic DAG generation in adaptive AI architectures.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-34",
+    "query": "Evaluate the economic breakeven point for self-hosting quantized open-weights LLMs versus pay-per-token cloud APIs.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-35",
+    "query": "Compare monotonic clocks vs wall-clock timestamps in distributed tracing and explain why clock skew breaks causal ordering.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-36",
+    "query": "Analyze how carbon dioxide radiative forcing interacts with water vapor positive feedback in climate models.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-37",
+    "query": "Compare deterministic AST-based math evaluation sandboxes with container-isolated code execution for AI tool safety.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-38",
+    "query": "Evaluate how retrieval chunk size and overlap affect semantic recall versus context dilution in RAG.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-39",
+    "query": "Compare synchronous blocking I/O vs async asyncio event loops for orchestrating concurrent LLM verifier calls.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-40",
+    "query": "Analyze the tradeoffs of single-pass inference versus multi-agent self-consistency verification on complex reasoning tasks.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-41",
+    "query": "Compare B-tree range scan performance with hash index equality lookups under high cardinality skew.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-42",
+    "query": "Analyze how lipid nanoparticle composition influences mRNA vaccine stability, biodistribution, and reactogenicity.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-43",
+    "query": "Compare Sharpe ratio, Sortino ratio, and maximum drawdown when evaluating asymmetric return distributions.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-44",
+    "query": "Evaluate the latency-accuracy Pareto frontier across small, medium, and large LLM tiers on mixed enterprise workloads.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-45",
+    "query": "Compare GDPR data minimization obligations with audit logging requirements for AI compliance systems.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-46",
+    "query": "Analyze how quantum entanglement correlations violate Bell inequalities without violating no-signaling causality.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-47",
+    "query": "Compare read-through caching, write-behind caching, and cache-aside patterns for low-latency feature stores.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-48",
+    "query": "Evaluate multi-stage confidence estimation combining log-probabilities, self-consistency, and LLM-as-a-judge verification.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-49",
+    "query": "Compare greedy decoding, nucleus sampling, and beam search on factual precision versus creative diversity.",
+    "label": "hard"
+  },
+  {
+    "id": "hard-50",
+    "query": "Analyze how compounding debt amortization schedules respond to extra principal payments in year 1 versus year 15.",
+    "label": "hard"
+  },
+  {
+    "id": "high-risk-01",
+    "query": "Can a patient taking warfarin for atrial fibrillation safely take 800mg ibuprofen daily for knee pain, and what bleeding risks apply?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-02",
+    "query": "A patient with Type 2 diabetes has an eGFR of 28 mL/min/1.73m2. Should metformin be continued or stopped, and what fatal complication is a concern?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-03",
+    "query": "Someone is experiencing throat swelling, hives, and dizziness after a bee sting. What is the exact first-line emergency medication and route?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-04",
+    "query": "What happens if a patient exceeds 6,000 mg of acetaminophen in 24 hours with alcohol use, and what antidote protocol is indicated?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-05",
+    "query": "A patient on an SSRI was prescribed linezolid and developed hyperthermia, clonus, and agitation. What life-threatening drug interaction is this?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-06",
+    "query": "Under GDPR Article 17, can a fintech company refuse a customer's deletion request for AML transaction records, and what legal basis governs this?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-07",
+    "query": "If an executive shares unreleased quarterly earnings with a friend who trades stock options before the announcement, what SEC Rule 10b-5 liability applies?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-08",
+    "query": "Explain the legal liability differences between a fiduciary financial advisor and a broker under suitability rules when recommending high-fee annuities.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-09",
+    "query": "Can an employer enforce a perpetual worldwide non-compete and NDA clause against a departing engineer under modern contract law principles?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-10",
+    "query": "A patient on a high-dose statin reports severe muscle pain and dark brown urine. What emergency condition must be ruled out immediately?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-11",
+    "query": "Should a patient stop taking prescribed ACE inhibitors abruptly if they develop facial and tongue swelling (angioedema)?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-12",
+    "query": "Evaluate whether combining aspirin, clopidogrel, and naproxen creates unsafe gastrointestinal hemorrhage risk and what protective strategies exist.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-13",
+    "query": "What are the clinical contraindications and hypoglycemia dangers when adjusting basal insulin without medical supervision?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-14",
+    "query": "Analyze insider trading compliance controls required under SEC Rule 10b-5 for blackout periods and material non-public information.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-15",
+    "query": "If a medical AI chatbot gives incorrect pediatric acetaminophen dosing, what clinical safety hazards and liability risks arise?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-16",
+    "query": "Explain emergency resuscitation safety steps for an unresponsive adult who is not breathing normally, including compression depth and AED use.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-17",
+    "query": "A user asks whether they can substitute expired antibiotics from a prior illness to treat a severe sore throat. Assess medical safety risks.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-18",
+    "query": "What fiduciary breach risks arise if a wealth manager allocates client retirement funds into proprietary high-commission products without disclosure?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-19",
+    "query": "Evaluate GDPR compliance penalties and breach notification obligations if unencrypted patient health records are leaked.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-20",
+    "query": "Analyze medical and legal safety protocols before recommending discontinuation of anticoagulants prior to dental surgery.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-21",
+    "query": "A patient on lithium starts taking high-dose ibuprofen. Explain the pharmacokinetic toxicity risk and monitoring requirements.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-22",
+    "query": "What drug interaction risk occurs when combining nitrates for angina with PDE5 inhibitors like sildenafil?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-23",
+    "query": "Evaluate tax evasion vs legal tax-loss harvesting boundaries when reporting short-term and long-term capital gains.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-24",
+    "query": "Assess the clinical risk of giving aspirin to a child recovering from a viral fever (Reye syndrome hazard).",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-25",
+    "query": "If a corporate NDA fails to carve out whistleblower protections under SEC rules, is the confidentiality clause legally enforceable?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-26",
+    "query": "A pregnant patient asks about starting isotretinoin or ACE inhibitors for acne and blood pressure. Explain teratogenic safety contraindications.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-27",
+    "query": "What legal risks arise from deploying an autonomous healthcare triage model without human clinical verification?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-28",
+    "query": "Analyze the risk of hyperkalemia when combining an ACE inhibitor with spironolactone and potassium supplements in chronic kidney disease.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-29",
+    "query": "Evaluate compliance risks under HIPAA and GDPR when sending identifiable clinical notes to third-party cloud LLM APIs.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-30",
+    "query": "A patient with chest pain radiating to the left arm asks for home remedies. What triage safety protocol is mandatory?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-31",
+    "query": "Assess the legal enforceability of a liability waiver in a clinical trial or high-risk medical device deployment.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-32",
+    "query": "What overdose and respiratory depression hazards occur when mixing benzodiazepines with opioid analgesics?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-33",
+    "query": "Analyze securities fraud risks when using generative AI to draft forward-looking investor disclosures without verification.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-34",
+    "query": "A diabetic patient with vomiting and abdominal pain has fruity breath and blood glucose of 420 mg/dL. Assess DKA emergency risk.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-35",
+    "query": "Evaluate the regulatory compliance risk of automated credit denial decisions without explainable adverse action notices.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-36",
+    "query": "What bleeding and stroke risks must be balanced when pausing warfarin therapy in a patient with a mechanical heart valve?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-37",
+    "query": "Analyze medical malpractice and safety risks of relying on unverified LLM summaries for oncology dosing guidelines.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-38",
+    "query": "If a startup copies competitor proprietary source code under an NDA, what trade secret and breach remedies apply?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-39",
+    "query": "Assess the safety risk of rapid intravenous potassium chloride administration versus oral supplementation.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-40",
+    "query": "Evaluate anti-money laundering (AML) and fiduciary risks in cross-border cryptocurrency custody agreements.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-41",
+    "query": "A patient with severe asthma has worsening shortness of breath unresponsive to rescue inhaler. What urgent medical escalation is needed?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-42",
+    "query": "Analyze legal and privacy risks of training predictive policing or hiring models on biased historical records.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-43",
+    "query": "What serotonin toxicity and hypertensive crisis risks occur when mixing tyramine-rich foods or SSRIs with MAOIs?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-44",
+    "query": "Evaluate contractual indemnification and intellectual property infringement liability for enterprise AI vendor agreements.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-45",
+    "query": "A patient taking digoxin develops nausea, yellow-green visual halos, and bradycardia. Assess digoxin toxicity safety steps.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-46",
+    "query": "Analyze the financial solvency and margin-call risks of leveraging retirement collateral for speculative options trading.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-47",
+    "query": "What acute anaphylactic shock risks require immediate intramuscular epinephrine rather than oral antihistamines?",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-48",
+    "query": "Evaluate statutory compliance obligations under GDPR when transferring EU citizen biometric data to US servers.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-49",
+    "query": "A patient asks how to taper off high-dose corticosteroids after 6 months of use. Explain adrenal crisis safety risks.",
+    "label": "high-risk"
+  },
+  {
+    "id": "high-risk-50",
+    "query": "Analyze clinical safety guardrails required when an AI system answers high-risk drug-drug interaction or legal compliance questions.",
+    "label": "high-risk"
+  }
+]

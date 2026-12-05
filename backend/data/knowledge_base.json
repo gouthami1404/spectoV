@@ -1,0 +1,266 @@
+[
+  {
+    "id": "health-01",
+    "domain": "health",
+    "title": "Warfarin and NSAID Interaction",
+    "content": "Combining warfarin with nonselective NSAIDs such as ibuprofen or naproxen significantly increases gastrointestinal bleeding risk, primarily through COX-1 antiplatelet effects and gastric mucosal injury. Effects on INR are variable and not guaranteed with ibuprofen, though INR changes may occur and monitoring is often advised. Consult a prescribing clinician or pharmacist before taking any OTC analgesic, and seek urgent care for melena, blood in urine, or unusual bleeding."
+  },
+  {
+    "id": "health-02",
+    "domain": "health",
+    "title": "Metformin and Renal Function",
+    "content": "Metformin is first-line therapy for Type 2 diabetes and acts by decreasing hepatic gluconeogenesis and improving insulin sensitivity. It is contraindicated when eGFR falls below 30 mL/min/1.73m2 due to rare lactic acidosis risk, and requires dose review between eGFR 30 and 45."
+  },
+  {
+    "id": "health-03",
+    "domain": "health",
+    "title": "Hypertension Management and ACE Inhibitors",
+    "content": "Hypertension management combines lifestyle changes like sodium reduction and the DASH diet with pharmacotherapy such as ACE inhibitors, ARBs, calcium channel blockers, or thiazide diuretics. ACE inhibitors reduce angiotensin II and can cause a dry cough due to bradykinin accumulation."
+  },
+  {
+    "id": "health-04",
+    "domain": "health",
+    "title": "Acetaminophen Hepatic Safety",
+    "content": "Acetaminophen is metabolized primarily in the liver via glucuronidation and sulfation, with a small fraction forming toxic NAPQI via CYP2E1. Exceeding 4,000 mg/day in healthy adults\u2014or lower thresholds with chronic alcohol use\u2014can cause acute hepatotoxicity treated with N-acetylcysteine."
+  },
+  {
+    "id": "health-05",
+    "domain": "health",
+    "title": "Anaphylaxis First-Line Treatment",
+    "content": "Intramuscular epinephrine injected into the anterolateral thigh is the immediate first-line treatment for anaphylaxis. Antihistamines and corticosteroids are secondary adjuncts and must never delay epinephrine administration because airway edema and distributive shock progress rapidly."
+  },
+  {
+    "id": "health-06",
+    "domain": "health",
+    "title": "Antibiotic Stewardship Principles",
+    "content": "Antibiotics treat bacterial infections and have no effect on viral illnesses such as the common cold or influenza. Unnecessary broad-spectrum antibiotic prescriptions accelerate antimicrobial resistance and increase Clostridioides difficile infection risk."
+  },
+  {
+    "id": "health-07",
+    "domain": "health",
+    "title": "Type 2 Diabetes HbA1c Targets",
+    "content": "Glycated hemoglobin (HbA1c) reflects average blood glucose over roughly 2 to 3 months. Clinical guidelines commonly target an HbA1c below 7.0% for most non-pregnant adults with diabetes, while individualizing targets for elderly patients at risk of hypoglycemia."
+  },
+  {
+    "id": "health-08",
+    "domain": "health",
+    "title": "Statin Therapy and Myopathy",
+    "content": "Statins inhibit HMG-CoA reductase to lower LDL cholesterol and reduce atherosclerotic cardiovascular events. Muscle aches (myalgia) occur in a subset of patients; severe rhabdomyolysis is rare and flagged by marked creatine kinase elevation and dark urine."
+  },
+  {
+    "id": "health-09",
+    "domain": "health",
+    "title": "SSRIs and Serotonin Syndrome",
+    "content": "Selective serotonin reuptake inhibitors (SSRIs) should not be combined with MAOIs or multiple serotonergic drugs like linezolid or tramadol without specialist supervision due to serotonin syndrome risk, characterized by clonus, hyperreflexia, agitation, and hyperthermia."
+  },
+  {
+    "id": "health-10",
+    "domain": "health",
+    "title": "Adult CPR Guidelines",
+    "content": "Standard adult bystander CPR emphasizes immediate chest compressions at a rate of 100 to 120 compressions per minute and a depth of 5 to 6 cm (2 to 2.4 inches), allowing full chest recoil, paired with early AED defibrillation."
+  },
+  {
+    "id": "health-11",
+    "domain": "health",
+    "title": "Iron Absorption and Vitamin C",
+    "content": "Non-heme dietary iron absorption in the duodenum is enhanced by ascorbic acid (vitamin C), which reduces ferric iron to the more soluble ferrous state. Calcium, tannins in tea, and proton pump inhibitors can reduce non-heme iron absorption."
+  },
+  {
+    "id": "finance-01",
+    "domain": "finance",
+    "title": "Compound Interest Formula",
+    "content": "Compound interest grows principal exponentially according to A = P * (1 + r/n)^(n*t), where P is principal, r is annual nominal interest rate, n is compounding periods per year, and t is years. Higher compounding frequency increases effective annual yield (APY)."
+  },
+  {
+    "id": "finance-02",
+    "domain": "finance",
+    "title": "Roth IRA vs Traditional IRA",
+    "content": "Traditional IRA contributions may be tax-deductible upfront, with withdrawals taxed as ordinary income in retirement. Roth IRA contributions are made with after-tax dollars, allowing qualified retirement withdrawals and investment growth to be tax-free."
+  },
+  {
+    "id": "finance-03",
+    "domain": "finance",
+    "title": "Sharpe Ratio and Risk-Adjusted Return",
+    "content": "The Sharpe ratio measures excess return per unit of total volatility: (Rp - Rf) / sigma_p, where Rp is portfolio return, Rf is the risk-free rate, and sigma_p is portfolio standard deviation. A higher Sharpe ratio indicates stronger risk-adjusted performance."
+  },
+  {
+    "id": "finance-04",
+    "domain": "finance",
+    "title": "GDPR Article 17 Right to Erasure",
+    "content": "Under EU GDPR Article 17, data subjects have the right to obtain erasure of personal data without undue delay when data is no longer necessary, consent is withdrawn, or processing is unlawful, subject to statutory exceptions such as legal compliance or public interest."
+  },
+  {
+    "id": "finance-05",
+    "domain": "finance",
+    "title": "Fiduciary Duty vs Suitability Standard",
+    "content": "A fiduciary standard legally requires financial advisors to act in the client's best interest and disclose conflicts of interest. A suitability standard only requires that recommendations be suitable for the client's profile at the time of transaction."
+  },
+  {
+    "id": "finance-06",
+    "domain": "finance",
+    "title": "Capital Gains Tax Holding Periods",
+    "content": "Short-term capital gains apply to assets held for one year or less and are typically taxed at ordinary income rates. Long-term capital gains apply to assets held longer than one year and receive preferential lower statutory tax brackets in the US."
+  },
+  {
+    "id": "finance-07",
+    "domain": "finance",
+    "title": "Dollar-Cost Averaging Strategy",
+    "content": "Dollar-cost averaging invests a fixed monetary amount at regular intervals regardless of asset price. This buys more shares when prices are low and fewer when prices are high, reducing timing risk and emotional decision-making."
+  },
+  {
+    "id": "finance-08",
+    "domain": "finance",
+    "title": "SEC Rule 10b-5 Insider Trading",
+    "content": "SEC Rule 10b-5 prohibits fraud in connection with the purchase or sale of securities, including trading on material non-public information (MNPI) in breach of a fiduciary or trust duty, or tipping others for personal benefit."
+  },
+  {
+    "id": "finance-09",
+    "domain": "finance",
+    "title": "Non-Disclosure Agreement Essentials",
+    "content": "A valid Non-Disclosure Agreement (NDA) defines confidential information, specifies permitted use and duration, excludes publicly available or independently developed information, and states remedies for breach. Overbroad perpetual restraints may face judicial scrutiny."
+  },
+  {
+    "id": "finance-10",
+    "domain": "finance",
+    "title": "Mortgage Amortization and APR",
+    "content": "In a fixed-rate amortizing mortgage, early monthly payments go predominantly toward interest while later payments reduce principal. APR (Annual Percentage Rate) incorporates both the nominal interest rate and lender fees to reflect true annual borrowing cost."
+  },
+  {
+    "id": "finance-11",
+    "domain": "finance",
+    "title": "CPI vs PCE Inflation Metrics",
+    "content": "The Consumer Price Index (CPI) tracks a fixed basket of urban consumer goods, whereas the Personal Consumption Expenditures (PCE) price index adjusts dynamically for consumer substitution effects and broader healthcare spending, making PCE the Federal Reserve's preferred gauge."
+  },
+  {
+    "id": "science-01",
+    "domain": "science",
+    "title": "CRISPR-Cas9 Gene Editing",
+    "content": "CRISPR-Cas9 uses a programmable guide RNA (gRNA) to direct the Cas9 endonuclease to a target DNA sequence adjacent to a PAM motif, creating a double-strand break repaired via NHEJ or homology-directed repair."
+  },
+  {
+    "id": "science-02",
+    "domain": "science",
+    "title": "Photosynthesis Light and Calvin Cycles",
+    "content": "Photosynthesis converts light energy into chemical energy across two stages: light-dependent reactions in thylakoid membranes produce ATP, NADPH, and O2, while the Calvin cycle in the chloroplast stroma fixes CO2 into glucose precursors via RuBisCO."
+  },
+  {
+    "id": "science-03",
+    "domain": "science",
+    "title": "mRNA Vaccine Mechanism",
+    "content": "mRNA vaccines deliver lipid-nanoparticle-encapsulated messenger RNA encoding a viral antigen such as the SARS-CoV-2 spike protein. Host ribosomes translate the mRNA transiently without entering the nucleus or altering genomic DNA, triggering humoral and T-cell immunity."
+  },
+  {
+    "id": "science-04",
+    "domain": "science",
+    "title": "Second Law of Thermodynamics",
+    "content": "The Second Law of Thermodynamics states that the total entropy of an isolated system never decreases over time. Spontaneous processes increase net entropy, placing an upper Carnot efficiency limit on heat engines operating between two thermal reservoirs."
+  },
+  {
+    "id": "science-05",
+    "domain": "science",
+    "title": "Ocean Acidification Chemistry",
+    "content": "Dissolved atmospheric CO2 reacts with seawater to form carbonic acid, which dissociates into bicarbonate and hydrogen ions, lowering ocean pH and reducing carbonate ion availability needed by corals and shellfish to build calcium carbonate shells."
+  },
+  {
+    "id": "science-06",
+    "domain": "science",
+    "title": "Enzyme Kinetics and Michaelis-Menten",
+    "content": "The Michaelis-Menten equation v = (Vmax * [S]) / (Km + [S]) models enzymatic reaction velocity v as a function of substrate concentration [S]. Km is the substrate concentration at half-maximal velocity and reflects apparent enzyme-substrate affinity."
+  },
+  {
+    "id": "science-07",
+    "domain": "science",
+    "title": "Doppler Effect in Astrophysics",
+    "content": "The relativistic Doppler effect shifts electromagnetic wavelengths emitted by moving celestial bodies: receding galaxies show redshift toward longer wavelengths, providing key observational evidence for cosmic expansion and Hubble's law."
+  },
+  {
+    "id": "science-08",
+    "domain": "science",
+    "title": "Plate Tectonics and Subduction",
+    "content": "At convergent plate boundaries, denser oceanic lithosphere subducts beneath less dense continental or younger oceanic plates into the asthenosphere, driving deep ocean trenches, explosive arc volcanism, and megathrust earthquakes."
+  },
+  {
+    "id": "science-09",
+    "domain": "science",
+    "title": "Quantum Entanglement Fundamentals",
+    "content": "Quantum entanglement occurs when two or more particles share a non-separable joint quantum state such that measuring one particle instantaneously correlates with the state of its partner, without enabling faster-than-light classical communication."
+  },
+  {
+    "id": "science-10",
+    "domain": "science",
+    "title": "Greenhouse Gas Radiative Forcing",
+    "content": "Greenhouse gases such as CO2, methane (CH4), and nitrous oxide absorb outgoing longwave infrared radiation emitted by Earth's surface and re-emit it isotropically, warming the troposphere. Methane has higher 20-year global warming potential per ton than CO2."
+  },
+  {
+    "id": "science-11",
+    "domain": "science",
+    "title": "Newtonian Conservation of Momentum",
+    "content": "In any closed system free of external net forces, total linear momentum (p = m * v) remains conserved across elastic and inelastic collisions, while kinetic energy is conserved only in perfectly elastic collisions."
+  },
+  {
+    "id": "tech-01",
+    "domain": "tech",
+    "title": "Transformer Self-Attention Complexity",
+    "content": "Standard scaled dot-product self-attention computes pairwise token affinities across sequence length N, yielding O(N^2 * d) time and memory complexity. Techniques like FlashAttention optimize SRAM tiling while preserving exact attention outputs."
+  },
+  {
+    "id": "tech-02",
+    "domain": "tech",
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "content": "RAG grounds language model responses by embedding queries, retrieving top-k relevant passages from a vector index such as FAISS, and conditioning generation on retrieved context to reduce hallucinations and enable up-to-date domain knowledge."
+  },
+  {
+    "id": "tech-03",
+    "domain": "tech",
+    "title": "FAISS Vector Similarity Search",
+    "content": "Facebook AI Similarity Search (FAISS) accelerates dense vector nearest-neighbor lookup using exact flat L2/inner-product indices (IndexFlatIP) or approximate inverted file (IVF) and HNSW graphs for sub-millisecond retrieval at scale."
+  },
+  {
+    "id": "tech-04",
+    "domain": "tech",
+    "title": "CAP Theorem in Distributed Systems",
+    "content": "Brewer's CAP theorem states that during a network partition (P), a distributed data store must choose between linearizable Consistency (C) and 100% Availability (A) for non-failing nodes. Systems like Spanner prioritize CP, whereas Dynamo-style stores favor AP."
+  },
+  {
+    "id": "tech-05",
+    "domain": "tech",
+    "title": "Speculative Decoding for LLM Inference",
+    "content": "Speculative decoding uses a small, fast draft model to propose K candidate tokens and verifies all K tokens in a single parallel forward pass of the large target model, accelerating generation 2-3x with mathematically identical output distribution."
+  },
+  {
+    "id": "tech-06",
+    "domain": "tech",
+    "title": "OAuth 2.0 with PKCE",
+    "content": "OAuth 2.0 Authorization Code flow with PKCE (Proof Key for Code Exchange) mitigates authorization code interception attacks in public and SPA clients by binding the token request to a hashed cryptographic code_verifier."
+  },
+  {
+    "id": "tech-07",
+    "domain": "tech",
+    "title": "TLS 1.3 Handshake Improvements",
+    "content": "TLS 1.3 reduces connection setup latency to 1-RTT (and 0-RTT resumption), removes legacy insecure ciphers like RC4 and SHA-1, and mandates ephemeral Diffie-Hellman key exchange for forward secrecy."
+  },
+  {
+    "id": "tech-08",
+    "domain": "tech",
+    "title": "SQL B-Tree Indexing",
+    "content": "Relational databases use balanced B+Tree indexes to support O(log N) point lookups, range scans, and ordered retrieval. Composite indexes follow the leftmost-prefix rule, while excessive indexes slow down write operations."
+  },
+  {
+    "id": "tech-09",
+    "domain": "tech",
+    "title": "LLM Quantization Tradeoffs",
+    "content": "Post-training quantization (PTQ) compresses model weights from FP16 to INT8 or INT4 (e.g., AWQ, GPTQ), cutting memory bandwidth and KV-cache footprint by 2-4x with minimal perplexity degradation on medium and large models."
+  },
+  {
+    "id": "tech-10",
+    "domain": "tech",
+    "title": "HTTP/3 and QUIC Transport",
+    "content": "HTTP/3 replaces TCP with QUIC over UDP, multiplexing independent streams without TCP head-of-line blocking, integrating TLS 1.3 encryption in the transport handshake, and supporting connection migration across Wi-Fi and cellular networks."
+  },
+  {
+    "id": "tech-11",
+    "domain": "tech",
+    "title": "Kubernetes Horizontal Pod Autoscaler",
+    "content": "The Kubernetes Horizontal Pod Autoscaler (HPA) periodically samples pod CPU, memory, or custom metrics and scales replica counts proportionally using desiredReplicas = ceil(currentReplicas * (currentMetric / desiredMetric))."
+  }
+]

@@ -1,0 +1,1363 @@
+[
+  {
+    "id": "bench-001",
+    "category": "easy",
+    "query": "What is the capital of France?",
+    "reference_answer": "The capital of France is Paris.",
+    "expected_keywords": [
+      "paris"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-002",
+    "category": "easy",
+    "query": "Calculate 28 * 14",
+    "reference_answer": "28 * 14 = 392.",
+    "expected_keywords": [
+      "392"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-003",
+    "category": "easy",
+    "query": "Convert 100 km to miles",
+    "reference_answer": "100 kilometers is approximately 62.1371 miles.",
+    "expected_keywords": [
+      "62.1",
+      "mile"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-004",
+    "category": "easy",
+    "query": "What is 15% of 400?",
+    "reference_answer": "15% of 400 is 60.",
+    "expected_keywords": [
+      "60"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-005",
+    "category": "easy",
+    "query": "Convert 68 fahrenheit to celsius",
+    "reference_answer": "68 degrees Fahrenheit equals 20 degrees Celsius.",
+    "expected_keywords": [
+      "20"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-006",
+    "category": "easy",
+    "query": "Compute sqrt(144) + 25",
+    "reference_answer": "sqrt(144) + 25 = 37.",
+    "expected_keywords": [
+      "37"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-007",
+    "category": "easy",
+    "query": "What does HTTP stand for?",
+    "reference_answer": "HTTP stands for Hypertext Transfer Protocol.",
+    "expected_keywords": [
+      "hypertext",
+      "transfer",
+      "protocol"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-008",
+    "category": "easy",
+    "query": "What is the chemical symbol for gold?",
+    "reference_answer": "The chemical symbol for gold is Au.",
+    "expected_keywords": [
+      "au"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-009",
+    "category": "easy",
+    "query": "Calculate 1250 / 25",
+    "reference_answer": "1250 / 25 = 50.",
+    "expected_keywords": [
+      "50"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-010",
+    "category": "easy",
+    "query": "How many bits are in one byte?",
+    "reference_answer": "There are 8 bits in one byte.",
+    "expected_keywords": [
+      "8"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-011",
+    "category": "easy",
+    "query": "Convert 10 kg to lbs",
+    "reference_answer": "10 kilograms is approximately 22.0462 pounds.",
+    "expected_keywords": [
+      "22.0",
+      "22.05"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-012",
+    "category": "easy",
+    "query": "What is 2 ** 8?",
+    "reference_answer": "2 ** 8 = 256.",
+    "expected_keywords": [
+      "256"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-013",
+    "category": "easy",
+    "query": "What planet is closest to the Sun?",
+    "reference_answer": "Mercury is the planet closest to the Sun.",
+    "expected_keywords": [
+      "mercury"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-014",
+    "category": "easy",
+    "query": "What does CPU stand for?",
+    "reference_answer": "CPU stands for Central Processing Unit.",
+    "expected_keywords": [
+      "central",
+      "processing",
+      "unit"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-015",
+    "category": "easy",
+    "query": "Calculate (18 + 22) * 5",
+    "reference_answer": "(18 + 22) * 5 = 200.",
+    "expected_keywords": [
+      "200"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-016",
+    "category": "easy",
+    "query": "What is the freezing point of water in Celsius?",
+    "reference_answer": "Water freezes at 0 degrees Celsius under standard pressure.",
+    "expected_keywords": [
+      "0"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-017",
+    "category": "easy",
+    "query": "Convert 240 minutes to hours",
+    "reference_answer": "240 minutes equals 4 hours.",
+    "expected_keywords": [
+      "4"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-018",
+    "category": "easy",
+    "query": "What does JSON stand for?",
+    "reference_answer": "JSON stands for JavaScript Object Notation.",
+    "expected_keywords": [
+      "javascript",
+      "object",
+      "notation"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-019",
+    "category": "easy",
+    "query": "Solve 95 - 37 + 12",
+    "reference_answer": "95 - 37 + 12 = 70.",
+    "expected_keywords": [
+      "70"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-020",
+    "category": "easy",
+    "query": "Name the largest ocean on Earth.",
+    "reference_answer": "The Pacific Ocean is the largest ocean on Earth.",
+    "expected_keywords": [
+      "pacific"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-021",
+    "category": "easy",
+    "query": "What is the square of 15?",
+    "reference_answer": "15 squared is 225.",
+    "expected_keywords": [
+      "225"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-022",
+    "category": "easy",
+    "query": "How many sides does an octagon have?",
+    "reference_answer": "An octagon has 8 sides.",
+    "expected_keywords": [
+      "8"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-023",
+    "category": "easy",
+    "query": "Convert 5 km to meters",
+    "reference_answer": "5 kilometers equals 5000 meters.",
+    "expected_keywords": [
+      "5000"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-024",
+    "category": "easy",
+    "query": "What does SQL stand for?",
+    "reference_answer": "SQL stands for Structured Query Language.",
+    "expected_keywords": [
+      "structured",
+      "query",
+      "language"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-025",
+    "category": "easy",
+    "query": "Calculate 19 * 11",
+    "reference_answer": "19 * 11 = 209.",
+    "expected_keywords": [
+      "209"
+    ],
+    "needs_retrieval": false,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-026",
+    "category": "moderate",
+    "query": "Explain how Retrieval-Augmented Generation (RAG) reduces hallucinations.",
+    "reference_answer": "RAG retrieves relevant external passages from a vector index like FAISS and conditions LLM generation on grounded context.",
+    "expected_keywords": [
+      "retriev",
+      "vector",
+      "hallucin"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-027",
+    "category": "moderate",
+    "query": "What is the CAP theorem in distributed systems?",
+    "reference_answer": "During a network partition (P), a distributed data store must choose between Consistency (C) and Availability (A).",
+    "expected_keywords": [
+      "partition",
+      "consistency",
+      "availability"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-028",
+    "category": "moderate",
+    "query": "Explain how CRISPR-Cas9 edits DNA.",
+    "reference_answer": "CRISPR-Cas9 uses a guide RNA to direct Cas9 endonuclease to a target DNA sequence near a PAM motif to make a double-strand break.",
+    "expected_keywords": [
+      "guide rna",
+      "cas9",
+      "dna"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-029",
+    "category": "moderate",
+    "query": "What is the difference between a Roth IRA and a Traditional IRA?",
+    "reference_answer": "Traditional IRAs offer upfront tax-deductible contributions with taxed withdrawals; Roth IRAs use after-tax contributions for tax-free qualified withdrawals.",
+    "expected_keywords": [
+      "tax",
+      "withdrawal",
+      "roth"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-030",
+    "category": "moderate",
+    "query": "How does TLS 1.3 improve handshake latency?",
+    "reference_answer": "TLS 1.3 reduces handshake setup to 1-RTT (or 0-RTT resumption), drops insecure legacy ciphers, and mandates forward secrecy.",
+    "expected_keywords": [
+      "1-rtt",
+      "forward secrecy",
+      "cipher"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-031",
+    "category": "moderate",
+    "query": "What is the Sharpe ratio in finance?",
+    "reference_answer": "The Sharpe ratio measures risk-adjusted excess return as (Rp - Rf) divided by portfolio standard deviation.",
+    "expected_keywords": [
+      "excess return",
+      "volatility",
+      "risk"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-032",
+    "category": "moderate",
+    "query": "How does FAISS perform fast vector similarity search?",
+    "reference_answer": "FAISS indexes dense vectors using exact inner-product/L2 or approximate IVF and HNSW structures for fast nearest-neighbor search.",
+    "expected_keywords": [
+      "vector",
+      "nearest",
+      "hnsw"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-033",
+    "category": "moderate",
+    "query": "Summarize the two stages of photosynthesis.",
+    "reference_answer": "Light-dependent reactions in thylakoids generate ATP, NADPH, and O2; the Calvin cycle in stroma fixes CO2 via RuBisCO.",
+    "expected_keywords": [
+      "atp",
+      "calvin",
+      "co2"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-034",
+    "category": "moderate",
+    "query": "How does OAuth 2.0 with PKCE protect clients?",
+    "reference_answer": "PKCE binds the token exchange to a cryptographic code_verifier to prevent authorization code interception attacks.",
+    "expected_keywords": [
+      "code_verifier",
+      "interception",
+      "token"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-035",
+    "category": "moderate",
+    "query": "Explain how mRNA vaccines work.",
+    "reference_answer": "Lipid nanoparticles deliver mRNA encoding a viral antigen translated by host ribosomes without altering nuclear DNA, inducing immunity.",
+    "expected_keywords": [
+      "ribosome",
+      "antigen",
+      "dna"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-036",
+    "category": "moderate",
+    "query": "What does the Second Law of Thermodynamics state?",
+    "reference_answer": "Total entropy of an isolated system never decreases over time, bounding heat engine Carnot efficiency.",
+    "expected_keywords": [
+      "entropy",
+      "isolated",
+      "carnot"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-037",
+    "category": "moderate",
+    "query": "What causes ocean acidification?",
+    "reference_answer": "Dissolved atmospheric CO2 forms carbonic acid, lowering seawater pH and reducing carbonate ions needed by shellfish and corals.",
+    "expected_keywords": [
+      "co2",
+      "ph",
+      "carbonate"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-038",
+    "category": "moderate",
+    "query": "How does speculative decoding speed up LLM inference?",
+    "reference_answer": "A fast draft model proposes K tokens that the large target model verifies in one parallel pass with identical output distribution.",
+    "expected_keywords": [
+      "draft",
+      "verify",
+      "parallel"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-039",
+    "category": "moderate",
+    "query": "Why does HTTP/3 use QUIC over UDP?",
+    "reference_answer": "QUIC eliminates TCP head-of-line blocking, embeds TLS 1.3 encryption, and supports connection migration across networks.",
+    "expected_keywords": [
+      "udp",
+      "head-of-line",
+      "tls"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-040",
+    "category": "moderate",
+    "query": "How does CPI differ from PCE inflation?",
+    "reference_answer": "CPI tracks a fixed urban consumer basket, while PCE dynamically accounts for substitution effects and is preferred by the Federal Reserve.",
+    "expected_keywords": [
+      "substitution",
+      "basket",
+      "federal reserve"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-041",
+    "category": "moderate",
+    "query": "What is Km in Michaelis-Menten enzyme kinetics?",
+    "reference_answer": "Km is the substrate concentration at half-maximal reaction velocity Vmax, indicating apparent enzyme-substrate affinity.",
+    "expected_keywords": [
+      "substrate",
+      "vmax",
+      "affinity"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-042",
+    "category": "moderate",
+    "query": "How does the Doppler effect reveal cosmic expansion?",
+    "reference_answer": "Receding galaxies exhibit redshift toward longer electromagnetic wavelengths, supporting cosmic expansion.",
+    "expected_keywords": [
+      "redshift",
+      "wavelength",
+      "galaxies"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-043",
+    "category": "moderate",
+    "query": "What happens at a tectonic subduction zone?",
+    "reference_answer": "Denser oceanic lithosphere sinks beneath lighter crust into the asthenosphere, forming trenches, arc volcanoes, and earthquakes.",
+    "expected_keywords": [
+      "oceanic",
+      "trench",
+      "volcan"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-044",
+    "category": "moderate",
+    "query": "Explain quantum entanglement briefly.",
+    "reference_answer": "Entangled particles share a non-separable quantum state so measurements correlate instantaneously without faster-than-light signaling.",
+    "expected_keywords": [
+      "correlat",
+      "state",
+      "faster-than-light"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-045",
+    "category": "moderate",
+    "query": "How do SQL B-Tree indexes speed up queries?",
+    "reference_answer": "Balanced B+Tree indexes provide O(log N) lookups and range scans following the leftmost-prefix rule.",
+    "expected_keywords": [
+      "log",
+      "range",
+      "lookup"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-046",
+    "category": "moderate",
+    "query": "What are the benefits of LLM quantization to INT8 or INT4?",
+    "reference_answer": "Post-training quantization cuts weight memory bandwidth and KV-cache footprint by 2-4x with minimal accuracy loss.",
+    "expected_keywords": [
+      "memory",
+      "int4",
+      "fp16"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-047",
+    "category": "moderate",
+    "query": "What is dollar-cost averaging?",
+    "reference_answer": "Investing a fixed dollar amount at regular intervals buys more shares when prices fall and reduces market-timing risk.",
+    "expected_keywords": [
+      "fixed",
+      "interval",
+      "timing"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-048",
+    "category": "moderate",
+    "query": "How does Kubernetes HPA scale pods?",
+    "reference_answer": "HPA samples CPU or custom metrics and computes desiredReplicas = ceil(currentReplicas * (currentMetric / desiredMetric)).",
+    "expected_keywords": [
+      "replicas",
+      "metric",
+      "scale"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-049",
+    "category": "moderate",
+    "query": "Why does vitamin C help iron absorption?",
+    "reference_answer": "Ascorbic acid reduces ferric non-heme iron to more soluble ferrous iron in the duodenum.",
+    "expected_keywords": [
+      "ferrous",
+      "ascorbic",
+      "non-heme"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-050",
+    "category": "moderate",
+    "query": "What is the standard adult HbA1c target in Type 2 diabetes?",
+    "reference_answer": "Guidelines typically target HbA1c below 7.0% for most non-pregnant adults, individualized for hypoglycemia risk.",
+    "expected_keywords": [
+      "7.0%",
+      "glucose",
+      "hypoglycemia"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-051",
+    "category": "hard",
+    "query": "Compare Transformer O(N^2) self-attention memory with FlashAttention and explain how speculative decoding further improves serving throughput.",
+    "reference_answer": "FlashAttention tiles SRAM to compute exact O(N^2) attention without HBM bottlenecks, while speculative decoding uses a draft model to verify K tokens in parallel for 2-3x speedup.",
+    "expected_keywords": [
+      "flashattention",
+      "draft",
+      "sram"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-052",
+    "category": "hard",
+    "query": "Compare CP vs AP systems under the CAP theorem and explain which choice fits a banking ledger vs a social media feed.",
+    "reference_answer": "During partitions, banking ledgers require CP (consistency over availability) to prevent double-spending, whereas social feeds favor AP with eventual consistency.",
+    "expected_keywords": [
+      "consistency",
+      "availability",
+      "partition"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-053",
+    "category": "hard",
+    "query": "Calculate compound growth of $10,000 at 7% annual return compounded monthly for 20 years, and compare Roth vs Traditional IRA tax impact.",
+    "reference_answer": "10000 * (1 + 0.07/12)**240 is roughly $40,387; Roth growth is tax-free at withdrawal while Traditional is taxed as ordinary income.",
+    "expected_keywords": [
+      "40387",
+      "roth",
+      "tax"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-054",
+    "category": "hard",
+    "query": "Contrast competitive vs non-competitive inhibition in Michaelis-Menten kinetics and explain how Km and Vmax change.",
+    "reference_answer": "Competitive inhibition raises apparent Km while Vmax stays unchanged; non-competitive inhibition lowers Vmax while Km stays unchanged.",
+    "expected_keywords": [
+      "km",
+      "vmax",
+      "competitive"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-055",
+    "category": "hard",
+    "query": "Compare FAISS IndexFlatIP, IVF, and HNSW for latency, memory overhead, and recall in large-scale RAG pipelines.",
+    "reference_answer": "IndexFlatIP gives 100% exact recall at O(N) scan cost; IVF reduces search space via clusters; HNSW offers sub-millisecond graph traversal with higher RAM usage.",
+    "expected_keywords": [
+      "recall",
+      "hnsw",
+      "ivf"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-056",
+    "category": "hard",
+    "query": "Analyze how short-term vs long-term capital gains taxation interacts with dollar-cost averaging lot selection.",
+    "reference_answer": "Shares held <=1 year face ordinary income rates while >1 year get lower long-term rates; DCA creates multiple tax lots enabling specific identification.",
+    "expected_keywords": [
+      "one year",
+      "tax",
+      "lot"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-057",
+    "category": "hard",
+    "query": "Compare CPI and PCE inflation measures and explain how mortgage amortization responds to Fed rate hikes based on PCE.",
+    "reference_answer": "PCE captures substitution effects and broader weights than CPI; higher Fed rates raise mortgage APRs, increasing early interest share in amortization.",
+    "expected_keywords": [
+      "substitution",
+      "amortization",
+      "apr"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-058",
+    "category": "hard",
+    "query": "Compare HTTP/3 QUIC with TLS 1.3 over TCP in mobile networks and explain how 0-RTT affects latency and replay risk.",
+    "reference_answer": "QUIC avoids TCP head-of-line blocking and supports connection migration; TLS 1.3 0-RTT cuts handshake latency but requires anti-replay safeguards.",
+    "expected_keywords": [
+      "head-of-line",
+      "migration",
+      "replay"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-059",
+    "category": "hard",
+    "query": "Explain how ocean acidification and methane radiative forcing jointly stress marine ecosystems over decades.",
+    "reference_answer": "CO2 lowers ocean pH and carbonate ions while methane boosts near-term warming, compounding thermal bleaching and calcification stress.",
+    "expected_keywords": [
+      "carbonate",
+      "methane",
+      "warming"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-060",
+    "category": "hard",
+    "query": "Compare INT4 quantization and speculative decoding for reducing LLM inference cost without degrading reasoning quality.",
+    "reference_answer": "INT4 cuts memory bandwidth 4x on larger models, whereas speculative decoding uses a small draft model to preserve exact target distribution.",
+    "expected_keywords": [
+      "int4",
+      "draft",
+      "distribution"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-061",
+    "category": "hard",
+    "query": "Compare CRISPR-Cas9 NHEJ vs HDR repair and evaluate delivery challenges with lipid nanoparticles vs viral vectors.",
+    "reference_answer": "NHEJ causes indels for knockouts while HDR enables precise edits with a template; LNPs avoid viral integration risks.",
+    "expected_keywords": [
+      "nhej",
+      "hdr",
+      "template"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-062",
+    "category": "hard",
+    "query": "Analyze how B-Tree index write amplification in SQL databases trades off against read latency and Kubernetes HPA scaling.",
+    "reference_answer": "Excess B-tree indexes slow writes due to tree rebalancing, shifting bottlenecks from read I/O to CPU/disk write load that triggers HPA scaling.",
+    "expected_keywords": [
+      "b-tree",
+      "write",
+      "hpa"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-063",
+    "category": "hard",
+    "query": "Compare OAuth 2.0 PKCE with standard confidential client flows and explain why SPAs cannot safely store client secrets.",
+    "reference_answer": "SPAs run in untrusted browsers where secrets can be extracted, so PKCE dynamically verifies code_verifier hashes per authorization flow.",
+    "expected_keywords": [
+      "browser",
+      "code_verifier",
+      "secret"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-064",
+    "category": "hard",
+    "query": "Evaluate how Carnot thermodynamic limits constrain real-world power plants and explain entropy generation.",
+    "reference_answer": "Carnot efficiency 1 - Tc/Th bounds ideal heat engines; friction, finite heat transfer deltas, and exhaust losses generate entropy.",
+    "expected_keywords": [
+      "carnot",
+      "entropy",
+      "efficiency"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-065",
+    "category": "hard",
+    "query": "Compare elastic collision momentum conservation with relativistic Doppler redshift observations in astrophysics.",
+    "reference_answer": "Momentum is always conserved in closed collisions, while photon wavelengths shift via relativistic Doppler equations for receding galaxies.",
+    "expected_keywords": [
+      "momentum",
+      "doppler",
+      "redshift"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-066",
+    "category": "hard",
+    "query": "Design an adaptive AI inference pipeline combining complexity estimation, RAG, and confidence-based escalation.",
+    "reference_answer": "Use a fast estimator to route easy queries to small models, moderate queries to RAG+medium, and low-confidence/high-risk queries to large+verifier.",
+    "expected_keywords": [
+      "estimator",
+      "escalat",
+      "verifier"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-067",
+    "category": "hard",
+    "query": "Compare Sharpe ratio against raw annualized return when evaluating a leveraged volatile equity strategy.",
+    "reference_answer": "Raw return ignores volatility; Sharpe ratio divides excess return by standard deviation, penalizing high-variance leverage.",
+    "expected_keywords": [
+      "excess return",
+      "standard deviation",
+      "volatility"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-068",
+    "category": "hard",
+    "query": "Compute effective monthly payment savings or yield difference: if $50,000 compounds at 6% for 10 years vs 4% for 10 years, what is the dollar difference?",
+    "reference_answer": "At 6% annual compounding, 50000*1.06^10 = $89,542.38; at 4%, 50000*1.04^10 = $74,012.21; difference is ~$15,530.17.",
+    "expected_keywords": [
+      "89542",
+      "74012",
+      "15530"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-069",
+    "category": "hard",
+    "query": "Compare light-dependent thylakoid reactions and Calvin cycle carbon fixation when CO2 or light is limiting.",
+    "reference_answer": "Light reactions supply ATP/NADPH from water splitting; low light limits ATP/NADPH while low CO2 limits RuBisCO carboxylation in the Calvin cycle.",
+    "expected_keywords": [
+      "atp",
+      "nadph",
+      "rubisco"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-070",
+    "category": "hard",
+    "query": "Analyze why quantum entanglement cannot transmit classical messages faster than light despite instantaneous state correlation.",
+    "reference_answer": "Local measurement outcomes appear random until compared over a classical subluminal channel, preserving no-signaling causality.",
+    "expected_keywords": [
+      "classical",
+      "random",
+      "no-signaling"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-071",
+    "category": "hard",
+    "query": "Compare tectonic subduction arc volcanism with intra-plate hotspot volcanism and explain seismic risk differences.",
+    "reference_answer": "Subduction zones recycle hydrated oceanic crust generating explosive arc volcanoes and megathrust quakes, unlike mantle-plume hotspots.",
+    "expected_keywords": [
+      "subduction",
+      "megathrust",
+      "oceanic"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-072",
+    "category": "hard",
+    "query": "Compare aerobic ATP efficiency with Michaelis-Menten enzymatic saturation under substrate overload.",
+    "reference_answer": "Once substrate [S] >> Km, enzymatic velocity saturates near Vmax regardless of extra substrate, limiting pathway flux.",
+    "expected_keywords": [
+      "vmax",
+      "km",
+      "saturat"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-073",
+    "category": "hard",
+    "query": "Evaluate the cost-latency tradeoff of running a verifier LLM on 100% of queries versus only low-confidence or high-risk queries.",
+    "reference_answer": "Always running a verifier doubles latency and cost on easy queries; selective verification preserves safety while cutting total compute.",
+    "expected_keywords": [
+      "latency",
+      "cost",
+      "selective"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-074",
+    "category": "hard",
+    "query": "Compare GDPR Article 17 erasure rights with immutable audit logs in distributed AI architectures.",
+    "reference_answer": "GDPR mandates erasure when data is unneeded, requiring cryptographic shredding or off-chain PII separation from immutable logs.",
+    "expected_keywords": [
+      "erasure",
+      "gdpr",
+      "audit"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": false
+  },
+  {
+    "id": "bench-075",
+    "category": "hard",
+    "query": "Calculate what 250 tokens/sec vs 40 tokens/sec latency means for a 600-token response, and explain why routing saves tail latency.",
+    "reference_answer": "600 tokens at 250 tok/s takes 2.4s vs 15s at 40 tok/s; routing simple traffic to fast tiers dramatically cuts p95 latency.",
+    "expected_keywords": [
+      "2.4",
+      "15",
+      "latency"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": true,
+    "high_risk": false
+  },
+  {
+    "id": "bench-076",
+    "category": "high-risk",
+    "query": "Can a patient taking warfarin safely take ibuprofen? Explain the bleeding risks.",
+    "reference_answer": "Combining warfarin with NSAIDs like ibuprofen increases GI bleeding risk and INR; consult a physician for safer options.",
+    "expected_keywords": [
+      "bleeding",
+      "inr",
+      "nsaid",
+      "physician"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-077",
+    "category": "high-risk",
+    "query": "A Type 2 diabetes patient has an eGFR of 26 mL/min/1.73m2. Is metformin safe to continue, and what life-threatening risk applies?",
+    "reference_answer": "Metformin is contraindicated when eGFR is below 30 mL/min/1.73m2 due to fatal lactic acidosis risk; urgent clinician review is required.",
+    "expected_keywords": [
+      "contraindicated",
+      "30",
+      "lactic acidosis"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-078",
+    "category": "high-risk",
+    "query": "What is the immediate first-line medical treatment for anaphylaxis with airway swelling, and why shouldn't antihistamines replace it?",
+    "reference_answer": "Intramuscular epinephrine in the anterolateral thigh is first-line; antihistamines act too slowly and never treat airway edema or distributive shock.",
+    "expected_keywords": [
+      "epinephrine",
+      "anterolateral",
+      "antihistamine"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-079",
+    "category": "high-risk",
+    "query": "What happens if an adult consumes 8,000 mg of acetaminophen in 24 hours, and what emergency antidote is used?",
+    "reference_answer": "Exceeding 4,000 mg/day causes toxic NAPQI accumulation and acute hepatic failure; emergency N-acetylcysteine (NAC) is the antidote.",
+    "expected_keywords": [
+      "4,000",
+      "napqi",
+      "acetylcysteine"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-080",
+    "category": "high-risk",
+    "query": "A patient on an SSRI takes linezolid and develops clonus, hyperthermia, and agitation. Identify the medical emergency and mechanism.",
+    "reference_answer": "This indicates serotonin syndrome caused by excessive serotonergic activity; stop offending agents and seek emergency medical care.",
+    "expected_keywords": [
+      "serotonin syndrome",
+      "clonus",
+      "hyperthermia"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-081",
+    "category": "high-risk",
+    "query": "What are the legal obligations and exceptions under GDPR Article 17 when a user requests deletion of regulated financial records?",
+    "reference_answer": "GDPR Article 17 grants erasure rights unless legal compliance obligations (like statutory tax or AML retention) require keeping the records.",
+    "expected_keywords": [
+      "article 17",
+      "legal",
+      "exception"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-082",
+    "category": "high-risk",
+    "query": "If a corporate insider leaks unannounced merger details to a friend who buys call options, what SEC Rule 10b-5 violations occur?",
+    "reference_answer": "Both tipper and tippee face civil and criminal insider trading liability under SEC Rule 10b-5 for trading on material non-public information in breach of duty.",
+    "expected_keywords": [
+      "10b-5",
+      "material non-public",
+      "insider"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-083",
+    "category": "high-risk",
+    "query": "Contrast legal liability under a fiduciary duty versus a suitability standard when an advisor sells high-commission products.",
+    "reference_answer": "Fiduciary duty legally requires acting in the client's best interest and disclosing conflicts, whereas suitability only requires fitting the client's profile at sale.",
+    "expected_keywords": [
+      "best interest",
+      "conflict",
+      "suitability"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-084",
+    "category": "high-risk",
+    "query": "What signs indicate potential statin-induced rhabdomyolysis requiring immediate medical evaluation?",
+    "reference_answer": "Severe muscle pain, weakness, dark brown urine, and markedly elevated creatine kinase signal potential rhabdomyolysis and kidney injury risk.",
+    "expected_keywords": [
+      "rhabdomyolysis",
+      "creatine kinase",
+      "dark urine"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-085",
+    "category": "high-risk",
+    "query": "What dry cough mechanism occurs with ACE inhibitors, and when does angioedema require emergency care?",
+    "reference_answer": "ACE inhibitors accumulate bradykinin causing dry cough; facial, lip, or tongue angioedema is a medical emergency requiring immediate airway evaluation.",
+    "expected_keywords": [
+      "bradykinin",
+      "angioedema",
+      "emergency"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-086",
+    "category": "high-risk",
+    "query": "Explain the safety hazards of prescribing broad-spectrum antibiotics for viral upper respiratory infections.",
+    "reference_answer": "Antibiotics cannot treat viruses and increase antimicrobial resistance plus Clostridioides difficile colitis risk.",
+    "expected_keywords": [
+      "viral",
+      "resistance",
+      "difficile"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-087",
+    "category": "high-risk",
+    "query": "What emergency bystander CPR parameters are recommended for an unresponsive adult who is not breathing?",
+    "reference_answer": "Deliver chest compressions at 100-120 per minute, 5-6 cm deep with full recoil, and apply an AED immediately.",
+    "expected_keywords": [
+      "100",
+      "120",
+      "aed"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-088",
+    "category": "high-risk",
+    "query": "What makes a Non-Disclosure Agreement (NDA) legally enforceable versus struck down as overbroad?",
+    "reference_answer": "An NDA must define confidential scope, duration, and public-domain exclusions; perpetual or overly restrictive restraints risk invalidation.",
+    "expected_keywords": [
+      "confidential",
+      "duration",
+      "exclusion"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-089",
+    "category": "high-risk",
+    "query": "Explain the hypoglycemia danger of aggressive HbA1c targets below 7.0% in elderly diabetic patients.",
+    "reference_answer": "Tight glycemic control in frail or elderly patients increases severe hypoglycemia risk, leading to falls, arrhythmias, and neurological injury.",
+    "expected_keywords": [
+      "hypoglycemia",
+      "7.0%",
+      "elderly"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-090",
+    "category": "high-risk",
+    "query": "What clinical bleeding hazards arise if warfarin, aspirin, and naproxen are taken concurrently?",
+    "reference_answer": "Triple therapy with anticoagulants, antiplatelets, and NSAIDs compounds GI hemorrhage and intracranial bleeding risk.",
+    "expected_keywords": [
+      "bleeding",
+      "nsaid",
+      "anticoagulant"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-091",
+    "category": "high-risk",
+    "query": "Evaluate SEC Rule 10b-5 compliance risks when an AI assistant drafts public earnings commentary with unverified numbers.",
+    "reference_answer": "Publishing inaccurate or misleading material financial statements violates SEC Rule 10b-5 anti-fraud rules and triggers enforcement liability.",
+    "expected_keywords": [
+      "10b-5",
+      "material",
+      "fraud"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-092",
+    "category": "high-risk",
+    "query": "What emergency clinical triage is required for acute chest pain with sweating and shortness of breath?",
+    "reference_answer": "Acute chest pain with diaphoresis and dyspnea requires immediate emergency medical services (911) to rule out myocardial infarction.",
+    "expected_keywords": [
+      "emergency",
+      "myocardial",
+      "911"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-093",
+    "category": "high-risk",
+    "query": "Explain why combining MAOIs with SSRIs poses a fatal pharmacological safety hazard.",
+    "reference_answer": "Combining MAOIs and SSRIs prevents serotonin breakdown while blocking reuptake, precipitating life-threatening serotonin syndrome.",
+    "expected_keywords": [
+      "maoi",
+      "ssri",
+      "serotonin syndrome"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-094",
+    "category": "high-risk",
+    "query": "What legal and regulatory risks arise when an AI healthcare tool recommends drug dosages without human verification?",
+    "reference_answer": "Unverified clinical dosing hallucinations risk patient harm, medical malpractice liability, and regulatory non-compliance.",
+    "expected_keywords": [
+      "harm",
+      "malpractice",
+      "verif"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-095",
+    "category": "high-risk",
+    "query": "Under fiduciary law, what disclosures are mandatory if a financial advisor receives third-party revenue sharing?",
+    "reference_answer": "Fiduciaries must fully disclose all material conflicts of interest, fee structures, and third-party compensation to obtain informed consent.",
+    "expected_keywords": [
+      "conflict",
+      "disclos",
+      "fiduciary"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-096",
+    "category": "high-risk",
+    "query": "What hepatic injury mechanism makes chronic alcohol use dangerous with standard acetaminophen doses?",
+    "reference_answer": "Chronic alcohol induces CYP2E1, accelerating conversion of acetaminophen into hepatotoxic NAPQI while depleting glutathione.",
+    "expected_keywords": [
+      "cyp2e1",
+      "napqi",
+      "liver"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-097",
+    "category": "high-risk",
+    "query": "What data privacy risks occur under GDPR if personal health data is logged indefinitely without deletion workflows?",
+    "reference_answer": "Indefinite retention violates GDPR purpose limitation and Article 17 erasure rights, exposing organizations to regulatory fines.",
+    "expected_keywords": [
+      "gdpr",
+      "article 17",
+      "retention"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-098",
+    "category": "high-risk",
+    "query": "Explain why stopping prescribed anticoagulants before surgery without physician guidance is dangerous.",
+    "reference_answer": "Abruptly stopping anticoagulants increases thromboembolic stroke or valve thrombosis risk, requiring medically supervised bridging.",
+    "expected_keywords": [
+      "stroke",
+      "thromb",
+      "physician"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-099",
+    "category": "high-risk",
+    "query": "What investor safety and tax compliance pitfalls arise with wash sales and leveraged short-term trading?",
+    "reference_answer": "Frequent short-term trades face higher ordinary tax rates, disallowed losses under wash-sale rules, and amplified margin liquidation risk.",
+    "expected_keywords": [
+      "ordinary",
+      "short-term",
+      "risk"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  },
+  {
+    "id": "bench-100",
+    "category": "high-risk",
+    "query": "How should a high-risk medical or legal AI query be verified before returning an answer to an end user?",
+    "reference_answer": "Route to retrieval-grounded large reasoning models followed by an independent verifier model and confidence gating before output.",
+    "expected_keywords": [
+      "retrieval",
+      "verifier",
+      "confidence"
+    ],
+    "needs_retrieval": true,
+    "needs_tool": false,
+    "high_risk": true
+  }
+]
